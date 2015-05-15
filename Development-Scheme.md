@@ -8,7 +8,7 @@ Below follows the development scheme for Goldiriath. All developers should adher
   * Work as expected, with no bugs in initial and thorough testing.
   * Adhere to all requirements from the `staging` branch.
 
-* The `staging` branch is development sync branch. When this branch meets all requirements of the `release` branch, this branch is merged into the `release` branch. _Other branches_ should merge with this branch in order to keep source code up to date.The source code on the `staging` branch is guaranteed to:
+* The `staging` branch is development sync branch. When this branch meets all requirements of the `release` branch, this branch is merged into the `release` branch. _Other branches_ should merge with this branch in order to keep source code up to date. The source code on the `staging` branch is guaranteed to:
   * Work as expected, with minor bugs at most in initial testing, where testing is possible.
   * Adhere to all requirements from _Other branches_.
 
