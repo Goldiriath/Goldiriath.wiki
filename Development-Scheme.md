@@ -1,0 +1,18 @@
+# Development Scheme #
+
+Below follows the development scheme for Goldiriath. All developers should adhere to this scheme when contributing to Goldiriath.
+
+* The `master` branch always reflects the source code for the plugin currently on the server. When you merge a branch into this branch, you're expected to reflect your changes on the server as well.
+
+* The `release` branch is the most stable branch not in sync with the server. When this branch is ready to be pushed to the server, it is merged into the `master` branch. The source code on the `release` branch is guaranteed to:
+  * Work as expected, with no bugs in initial and thorough testing.
+  * Adhere to all requirements from the `staging` branch.
+
+* The `staging` branch is development sync branch. When this branch adheres to all requirements in the `release` branch, this branch is merged into the `release` branch. The source code on the `staging` branch is guaranteed to:
+  * Work as expected, with minor bugs at most in initial testing, where testing is possible.
+  * Adhere to all requirements from _Other branches_.
+
+* Other branches are development branches. The source on these branches are guaranteed to:
+  * Compile without compile time errors.
+  * Show no errors at server start, unless the last commit on the branch is prefixed with _[Bleeding]_.
+
