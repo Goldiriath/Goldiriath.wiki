@@ -1,5 +1,3 @@
-# Quests #
-
 Here's an example quest:
 
 ###### Note: Unfinished, may be updated over time! ######
