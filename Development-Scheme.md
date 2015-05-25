@@ -1,5 +1,3 @@
-# Development Scheme #
-
 Below follows the development scheme for Goldiriath. All developers should adhere to this scheme when contributing to Goldiriath.
 
 * The `master` branch always reflects the source code for the plugin currently on the server. Only the `release` branch may be merged into this branch. When the `release` branch is merged into this branch, you're expected to reflect your changes on the server as well.
