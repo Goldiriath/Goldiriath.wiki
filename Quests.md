@@ -1,6 +1,5 @@
-Here's an example quest:
-
 ###### Note: Unfinished, may be updated over time! ######
+Here's an example quest:
 
 **global.yml** _Global settings and constants_
 ```yaml
