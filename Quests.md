@@ -50,19 +50,6 @@ triggers: # Triggers are or-based, any of the following will trigger the quest
 - obtain _death_bringer # Custom defined item.
 - obtain diamond_sword:5 # Or this item (damage value 5)
 
-actions:
-    # Called when a quest is successfully completed
-    complete:
-    - global yay_done
-    - command /broadcast <player> just completed the quest <quest>!
-    - message &2Good job! :D
-    - money add 150
-    - xp add 2000
-    - skillpoint 2
-    # Called when a quest is cancelled/aborted
-    cancel:
-    - command /broadcast <player> just cancelled the quest <quest>!
-
 stages:
     # Entry stage
     entry: # Predefined name, can not be modified
@@ -97,5 +84,18 @@ stages:
         actions:
         - message &4YEAH! You completed the quest!
         - zap complete # zap complete/cancel applies that action. Zap can also switch stages
+
+    complete: # Predefined name, can not be changed
+        actions:
+        - global yay_done
+        - command /broadcast <player> just completed the quest <quest>!
+        - message &2Good job! :D
+        - money add 150
+        - xp add 2000
+        - skillpoint 2
+
+    cancel: # Predefined name, can not be changed
+        actions:
+        - command /broadcast <player> just cancelled the quest <quest>!
 
 ```
