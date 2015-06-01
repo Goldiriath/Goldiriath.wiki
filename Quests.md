@@ -71,7 +71,6 @@ stages:
 
      # Another stage
     go_collect:
-
         actions:
         - message &dGreat! Now collect some bear arses! (porkchops)
 
