@@ -53,7 +53,6 @@ triggers: # Triggers are or-based, any of the following will trigger the quest
 stages:
     # Entry stage
     entry: # Predefined name, can not be modified
-
         actions:
         - message &dThanks for helping me!
         - delay 20 # In ticks = 1 second
