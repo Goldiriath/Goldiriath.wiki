@@ -1,6 +1,7 @@
 With MobSpawn profiles, you can configure the way mobspawn signs spawn mobs, follows in an example configuration.
 
 **profiles.yml**
+```yaml
 hellzombie:
     name: '&4Zombie of Hell'
     type: ZOMBIE
@@ -16,3 +17,4 @@ hellzombie:
             duration: -1
             amplifier: 1
             ambient: true
+```
