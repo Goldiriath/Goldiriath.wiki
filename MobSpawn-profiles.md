@@ -18,3 +18,5 @@ hellzombie:
             amplifier: 1
             ambient: true
 ```
+
+Potion effects: You can find the possible effect types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html).
