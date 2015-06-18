@@ -18,7 +18,7 @@ farmer_joe:
                 actions:
                 - quest start farmer_1
             no:
-                display: '&2No, I''m busy'
+                display: '&4No, I''m busy'
                 actions:
                 - zap busy
     dialogs:
