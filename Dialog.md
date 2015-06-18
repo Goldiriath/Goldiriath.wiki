@@ -9,10 +9,10 @@ farmer_joe:
     delay: 100 # Timeout before another dialog can be started
     name: Farmer Joe # Mob name
     click:
-        - ask_quest
-        - list_items_quest
-        - post_quest_passive
-        - default_passive
+    - ask_quest
+    - list_items_quest
+    - post_quest_passive
+    - default_passive
     options:
         helpme:
             yes:
