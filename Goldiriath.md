@@ -1,0 +1,16 @@
+Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repository houses Goldiriath's main plugin. It's very much still a work in progress (WIP), so don't expect anything to work just yet.
+
+### Roadmap ###
+* Current Status: **Pre-Alpha**
+* Reaching **Alpha** by October 2015
+* Reaching **Closed Beta** by January 2015
+* Reaching **Open Beta** by March 2015
+
+
+### Goldiriath Team ###
+* Founder: @hakhaktak (_No Github yet!_)
+* Community Manager: [@cashenkes](https://github.com/cashenkes)
+
+### Development Team ####
+* [@derpfacedirk](https://github.com/derpfacedirk) (Development Lead)
+* [@JeromSar](https://github.com/JeromSar)
