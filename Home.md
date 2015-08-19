@@ -14,17 +14,18 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * [@derpfacedirk](https://github.com/derpfacedirk)
 * [@JeromSar](https://github.com/JeromSar)
 * Zoltar_V
+* clouds0034
 
-### Development Team ####
+#### Development Team ####
 * [@derpfacedirk](https://github.com/derpfacedirk) - Lead Development
 * [@JeromSar](https://github.com/JeromSar)
 
-### Building Team ###
+#### Building Team ####
 * [@Breesboar](https://github.com/Breesboar) - Lead Architect
 * [@cashenkes](https://github.com/cashenkes)
 * Zoltar_V
 
-### Lore Team ###
+#### Lore Team ####
 * [@derpfacedirk](https://github.com/derpfacedirk) - Lead Lore
 * clouds0034
 * [@Breesboar](https://github.com/Breesboar)
