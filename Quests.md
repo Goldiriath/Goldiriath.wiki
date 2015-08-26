@@ -54,9 +54,8 @@ stages:
     # Entry stage
     entry: # Predefined name, can not be modified
         actions:
-        - message &dThanks for helping me!
-        - delay 20 # In ticks = 1 second
-        - message &dNow go kill some zombies and creepers!
+        - '10 note &dThanks for helping me!'
+        - '20 note &dNow go kill some zombies and creepers!'
 
         triggers:
             go_collect: # Next stage name, multiple of these are possible
@@ -71,7 +70,7 @@ stages:
      # Another stage
     go_collect:
         actions:
-        - message &dGreat! Now collect some bear arses! (porkchops)
+        - '10 note &dGreat! Now collect some bear arses! (porkchops)'
 
         triggers:
             quest_done:
@@ -80,20 +79,19 @@ stages:
     # Final stage
     quest_done:
         actions:
-        - message &4YEAH! You completed the quest!
-        - zap complete # zap complete/cancel applies that action. Zap can also switch stages
+        - '10 &4YEAH! You completed the quest!'
+        - '0 zap complete # zap complete/cancel applies that action. Zap can also switch stages'
 
-    complete: # Predefined name, can not be changed
+    complete: # Predefined name for completion
         actions:
-        - global yay_done
-        - command /broadcast <player> just completed the quest <quest>!
-        - message &2Good job! :D
-        - money add 150
-        - xp add 2000
-        - skillpoint 2
+        - '10 global yay_done'
+        - '10 command /broadcast <player> just completed the quest <quest>!
+        - '0 note &2Good job! :D'
+        - '0 money add 150'
+        - '0 xp add 2000'
+        - '0 skillpoint 2'
 
-    cancel: # Predefined name, can not be changed
+    cancel: # Predefined name for cancellation
         actions:
-        - command /broadcast <player> just cancelled the quest <quest>!
-
+        - '0 command /broadcast <player> just cancelled the quest <quest>!'
 ```
