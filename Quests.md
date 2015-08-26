@@ -1,7 +1,7 @@
 ###### Note: Unfinished, may be updated over time! ######
 Here's an example quest:
 
-**global.yml** _Global settings and constants_
+**global.yml** - Global settings and constants
 ```yaml
 requirements:
     health_and_mana:
@@ -15,7 +15,7 @@ actions:
     yay_done:
     - '0 command /broadcast Just completed <quest>!'
 ```
-**quest_tore_protecttown.yml** Quest with ID _tore_protecttown_
+**quest_tore_protecttown.yml** - Quest with ID _tore_protecttown_
 ```yaml
 meta:
     name: Protect the town!
