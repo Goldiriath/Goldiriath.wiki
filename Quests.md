@@ -13,7 +13,7 @@ requirements:
     - mana 50
 actions:
     yay_done:
-    - command /broadcast Just completed <quest>!
+    - '0 command /broadcast Just completed <quest>!'
 ```
 **quest_tore_protecttown.yml** _Quest with ID tore_protecttown_
 ```yaml
