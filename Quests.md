@@ -5,10 +5,10 @@ Here's an example quest:
 ```yaml
 requirements:
     health_and_mana:
-    - require 1 of 2 # Player must have 1 of 2 following requirements
+    - either 1 2 # Player must have 1 of 2 following requirements
     - health 80%
     - health 30
-    - require 1 of 2
+    - either 1 2
     - mana 100%
     - mana 50
 actions:
