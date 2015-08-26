@@ -45,10 +45,12 @@ requirements:
 
 triggers: # Triggers are or-based, any of the following will trigger the quest
 - location world:3324:65:804 5 # Center and radius
-- npc 32 # Trigger when NPC is clicked. Citizens should give us this ID
-- obtain IRON_ORE
-- obtain _death_bringer # Custom defined item.
-- obtain diamond_sword:5 # Or this item (damage value 5)
+- all 2 # The player will need to collect 5 iron ore, and obtain a death_bringer.
+- obtain IRON_ORE 5
+- obtain _death_bringer 1 # Custom defined item.
+- all 2 # Or, the player will need to collect 5 iron ore, and obtain a diamond sword with damage value 5.
+- obtain IRON_ORE 5
+- obtain diamond_sword:5 1 # Or this item (damage value 5)
 
 stages:
     # Entry stage
