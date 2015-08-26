@@ -15,7 +15,7 @@ actions:
     yay_done:
     - '0 command /broadcast Just completed <quest>!'
 ```
-**quest_tore_protecttown.yml** _Quest with ID tore_protecttown_
+**quest_tore_protecttown.yml** Quest with ID _tore_protecttown_
 ```yaml
 meta:
     name: Protect the town!
