@@ -82,7 +82,7 @@ stages:
     quest_done:
         script:
         - '10 note &4YEAH! You completed the quest!'
-        - '0 zap complete # zap complete/cancel applies that action. Zap can also switch stages'
+        - '0 zap complete # zap complete/cancel completes cancels the quest. Zap can also switch stages'
 
     complete: # Predefined name for completion
         script:
@@ -94,6 +94,6 @@ stages:
         - '0 skillpoint 2'
 
     cancel: # Predefined name for cancellation
-        actions:
+        script:
         - '0 command /broadcast <player> just cancelled the quest <quest>!'
 ```
