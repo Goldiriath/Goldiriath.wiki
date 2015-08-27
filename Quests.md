@@ -11,7 +11,7 @@ requirements:
     - either 1 2
     - mana 100%
     - mana 50
-actions:
+script:
     yay_done:
     - '0 command /broadcast Just completed <quest>!'
 ```
@@ -55,7 +55,7 @@ triggers: # Triggers are or-based, any of the following will trigger the quest
 stages:
     # Entry stage
     entry: # Predefined name, can not be modified
-        actions:
+        script:
         - '10 note &dThanks for helping me!'
         - '20 note &dNow go kill some zombies and creepers!'
 
@@ -71,7 +71,7 @@ stages:
 
      # Another stage
     go_collect:
-        actions:
+        script:
         - '10 note &dGreat! Now collect some bear arses! (porkchops)'
 
         triggers:
@@ -80,12 +80,12 @@ stages:
 
     # Final stage
     quest_done:
-        actions:
-        - '10 &4YEAH! You completed the quest!'
+        script:
+        - '10 note &4YEAH! You completed the quest!'
         - '0 zap complete # zap complete/cancel applies that action. Zap can also switch stages'
 
     complete: # Predefined name for completion
-        actions:
+        script:
         - '10 global yay_done'
         - '10 command /broadcast <player> just completed the quest <quest>!
         - '0 note &2Good job! :D'
