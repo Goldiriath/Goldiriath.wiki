@@ -45,7 +45,7 @@ dialogs:
         once: true # true/false really doesn't matter here, this dialog can't be click-triggered and we only start this dialog once, above.
         script:
         - '5 out joe_great Great! Thanks so much for helping'
-        - '5 action quest start farmer_1'
+        - '5 quest start farmer_1'
         - '0 note You just started a quest!'
         - '5 zap list_items_quest'
     busy_quest:
