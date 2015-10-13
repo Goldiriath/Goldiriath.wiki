@@ -9,10 +9,10 @@ groups:
     elite_good:
     - diamond_sword
     - _goliath
-    - golden_shovel 2
+    - 2 golden_shovel
     elite_bad:
-    - diamond_sword 4
-    - golden_shovel 5
+    - 4 diamond_sword
+    - 5 golden_shovel
 
 tables:
     boss:
@@ -20,7 +20,7 @@ tables:
             drops:
             - 50 1
             items:
-            - 1 group elite_good
+            - group elite_good 1
     some_id:
         '10':
             drops:
@@ -28,16 +28,16 @@ tables:
             - 2 40
             - 3 10
             items:
-            - 20 wooden_sword 1
-            - 5 dirt 64
-            - 1 diamond_sword 1
+            - 1 wooden_sword 20
+            - 64 dirt 30
+            - 1 diamond_sword 3
         '54':
             drops:
             - 1 20
             - 2 40
             - 3 10
             items:
-            - 70 group junk
-            - 15 group elite_good
-            - 15 group elite_bad
+            - group junk 70
+            - group elite_good 70 
+            - group elite_bad 500
 ```
