@@ -17,13 +17,13 @@ groups:
 tables:
     boss:
         '1':
-            weight:
+            drops:
             - 50 1
             items:
             - 1 group elite_good
     some_id:
         '10':
-            weight:
+            drops:
             - 1 20
             - 2 40
             - 3 10
@@ -32,7 +32,7 @@ tables:
             - 5 dirt 64
             - 1 diamond_sword 1
         '54':
-            weight:
+            drops:
             - 1 20
             - 2 40
             - 3 10
