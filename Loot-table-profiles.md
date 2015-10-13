@@ -5,7 +5,7 @@ Here is an example loot table profile config.
 
 groups:
     junk:
-    - dirt 5
+    - 10 dirt
     elite_good:
     - diamond_sword
     - _goliath
