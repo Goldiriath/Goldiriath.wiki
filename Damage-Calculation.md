@@ -35,7 +35,7 @@ The attack damage includes a modifier regarding the environment a player is in. 
 * `1.0` in daylight.
 * `0.9` at night. 
 * `0.7` in snowy conditions.
-* `0.6` in mountain areas
+* `0.6` in mountain areas.
 
 ##### Effective Damage ######
 The _effective damage_ is the damage that a mob or player receives during an attack. This damage is calculated as such.
