@@ -8,6 +8,9 @@ There are currently 4 item tiers available for use:
 * CRAFTED
 * LEGENDARY
 
+###### Item damage ######
+Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [Damage]).
+
 ---
 ###### Example tier configuration #######
 
