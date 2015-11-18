@@ -54,6 +54,7 @@ Each armor piece has a _base defense_. For most low to mid level armor pieces, t
 The effective damage includes a modifier for all equipped armor pieces. Because a player has multiple armor pieces, the armor modifier is calculated as follows.
 
 `r = Σ(p * (p/m)) / c`
+* Where `r` is the armor modifier.
 * Where `p` is a list of the armor modifiers of all equipped armor pieces.
 * Where `c` is the number of equipped armor pieces.
 * Where `m` is the highest armor modifier of all equipped armor pieces.
