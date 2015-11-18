@@ -1,7 +1,6 @@
 
 ##### Base Damage #####
 All in-game items have a _base damage_. Unless an item's base damage value is predefined (see [[Custom Items]]), this value is calculated from the following item properties:
-* The item's material
 * The item's level, if present
 * The item's tier, if present
 
