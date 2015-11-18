@@ -14,7 +14,7 @@ _The formula for calculating an item's base damage is yet to be defined._
 Where `b` is the base damage of a weapon.
 
 ##### Attack Damage #####
-When a player or mob attacks another player, the player deals _attack damage_. The attack damage is calculated as follows:
+When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
 
 `a = b * s * i * e`
 
