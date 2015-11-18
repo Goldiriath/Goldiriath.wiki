@@ -20,7 +20,7 @@ When a player or mob attacks another player, the player deals _attack damage_. T
 
 * Where `a` is a weapon's attack damage.
 * Where `s` is an attack's skill modifier.
-* Where `i is an attack's inventory modifier.
+* Where `i` is an attack's inventory modifier.
 * Where `e` is an attack's environmental modifier.
 
 ###### Skill Modifier #######
