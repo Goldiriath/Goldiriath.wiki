@@ -9,7 +9,7 @@ There are currently 4 item tiers available for use:
 * LEGENDARY
 
 ###### Item damage ######
-Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [Damage]).
+Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [[Damage Calculation]]).
 
 ---
 ###### Example tier configuration #######
