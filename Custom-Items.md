@@ -1,4 +1,6 @@
-##### Item types ######
+##### Item Material ######
+For weapons: Unless a `type` value is present, material type defaults, defaults to calculated type (see [[Damage Calculation]]).
+
 All usable materials can be found [here](https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Material.java).
 
 ##### Item tiers #####
@@ -11,6 +13,8 @@ There are currently 4 item tiers available for use:
 ##### Item damage #####
 Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [[Damage Calculation]]).
 
+##### Item Material #####
+
 ---
 ##### Example tier configuration ######
 
@@ -18,7 +22,7 @@ Unless a `damage` value is present, damage is calculated using the standard dama
 ```yaml
 evagarna:
     name: '&cEvagarna' # optional
-    type: IRON_SWORD # optional for weapons, defaults to calculated type (see [[Damage Calculatioon]])
+    type: IRON_SWORD # optional for weapons
     data: 2 # optional, defaults to 0
     damage: 20 # optional for weapons
     level: 8 # optional for non-weapons, defaults to 0
