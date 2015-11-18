@@ -50,7 +50,7 @@ The _effective damage_ is the damage that a mob or player receives during an att
 ###### Base Defense ######
 Each armor piece has a _base defense_. For most low to mid level armor pieces, this will be 0. When a mob or player receives damage, this damage is first subtracted before any other modifiers are multiplied. When multiple armor pieces with a non-zero base defense are equipped. They are all subtracted.
 
-###### Armor Modifier ######
+###### Armor Modifier #######
 The effective damage includes a modifier for all equipped armor pieces. Because a player has multiple armor pieces, the armor modifier is calculated as follows.
 
 `r = Σ(p * (p/m)) / c`
@@ -59,5 +59,5 @@ The effective damage includes a modifier for all equipped armor pieces. Because 
 * Where `c` is the number of equipped armor pieces.
 * Where `m` is the highest armor modifier of all equipped armor pieces.
 
-##### Inventory Modifier #####
+###### Inventory Modifier ######
 The effective damage includes a modifier for the currently equipped and applicable items in a player's inventory. These may include rings specialized armor and staffs. If multiple damage altering items are equipped, these modifiers are multiplied.
