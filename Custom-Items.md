@@ -1,14 +1,26 @@
-This is the default custom items file.
+##### Item types ######
+All usable materials can be found [here](https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Material.java).
+
+###### Item tiers ######
+There are currently 4 item tiers available for use:
+* BATTERED
+* NORMAL
+* CRAFTED
+* LEGENDARY
+
+---
+###### Example tier configuration #######
 
 **items.yml**
 ```yaml
 evagarna:
-    name: '&cEvagarna'
-    type: IRON_SWORD
-    data: 2
-    level: 8
-    tier: crafted
-    lore:
+    name: '&cEvagarna' # optional
+    type: IRON_SWORD # required
+    data: 2 # optional, defaults to 0
+    damage: 20 # optional for weapons, prohibited for non-weapons
+    level: 8 # optional for non-weapons, defaults to not-visible / 0
+    tier: CRAFTED # optional for non-weapons, defaults to not-visible
+    lore: # optional
     - '&2The <name> is a very rare sword that deals massive amounts of damage.'
     - '&2There are many who fear its existence, for good reason.'
 
@@ -17,7 +29,7 @@ goliath:
     type: DIAMOND_SWORD
     data: 2
     level: 16
-    tier: legendary
+    tier: LEGENDARY
     lore:
     - '&4There''s no sword quite like it, it''s just amazingly good at what it does:'
     - '&4Killing people'
