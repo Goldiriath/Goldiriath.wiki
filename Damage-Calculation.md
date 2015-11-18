@@ -43,7 +43,7 @@ The _effective damage_ is the damage that a mob or player receives during an att
 `f = max((a - d), 0) * r * o`
 * Where `f` is the effective damage of the attack.
 * Where `d` is the combined base defense of all equipped armor pieces.
-* Where `r` is a defense's armor modifier.
+* Where `r` is a defense's effective armor modifier.
 * Where `o` is a defense's inventory modifier.
 * Where `max(a,b)` is the [maximum function](http://www.fon.hum.uva.nl/praat/manual/Formulas_4__Mathematical_functions.html).
 
@@ -54,8 +54,8 @@ Each armor piece has a _base defense_. For most low to mid level armor pieces, t
 The effective damage includes a modifier for all equipped armor pieces. Because a player has multiple armor pieces, the armor modifier is calculated as follows.
 
 `r = Σ(p * (p/m)) / c`
-* Where `r` is the armor modifier.
-* Where `p` is a list of the armor modifiers of all equipped armor pieces.
+* Where `r` is the effective armor modifier.
+* Where `p` is the armor modifier for each armor piece of all equipped armor pieces.
 * Where `c` is the number of equipped armor pieces.
 * Where `m` is the highest armor modifier of all equipped armor pieces.
 
