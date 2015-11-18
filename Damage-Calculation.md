@@ -18,10 +18,10 @@ When a player or mob attacks another player, the player deals _attack damage_. T
 
 `a = b * s * i * e`
 
-Where `a` is a weapon's attack damage.
-Where `s` is an attack's skill modifier.
-Where `i is an attack's inventory modifier.
-Where `e` is an attack's environmental modifier.
+* Where `a` is a weapon's attack damage.
+* Where `s` is an attack's skill modifier.
+* Where `i is an attack's inventory modifier.
+* Where `e` is an attack's environmental modifier.
 
 ###### Skill Modifier #######
 The attack damage includes a modifier for the currently activated (passive) skills. Each activated skill may have a defined modifier regarding a specific or nonspecific weapon's damage. If multiple damage altering skills are active, these modifiers are multiplied.
