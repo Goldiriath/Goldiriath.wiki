@@ -9,7 +9,7 @@ The formula for calculating a player's level is as follows:
 
 With `x` being the XP and `g(x)` being the calculated level that can be acquired with that XP.
 
-Max XP: f(50) = 122500.
+Max XP: `f(50) = 122500`.
 
 **Example**
 Player "Notch" is leveling from level 13 to level 14
