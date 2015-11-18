@@ -1,4 +1,4 @@
-##### Item Material ######
+##### Item material ######
 For weapons: Unless a `type` value is present, material type defaults, defaults to calculated type (see [[Damage Calculation]]).
 
 All usable materials can be found [here](https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Material.java).
