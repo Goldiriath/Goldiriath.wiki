@@ -1,27 +1,27 @@
 ##### Item types ######
 All usable materials can be found [here](https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Material.java).
 
-###### Item tiers ######
+##### Item tiers #####
 There are currently 4 item tiers available for use:
 * BATTERED
 * NORMAL
 * CRAFTED
 * LEGENDARY
 
-###### Item damage ######
+##### Item damage #####
 Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [[Damage Calculation]]).
 
 ---
-###### Example tier configuration #######
+##### Example tier configuration ######
 
 **items.yml**
 ```yaml
 evagarna:
     name: '&cEvagarna' # optional
-    type: IRON_SWORD # required
+    type: IRON_SWORD # optional for weapons, defaults to calculated type (see [[Damage Calculatioon]])
     data: 2 # optional, defaults to 0
-    damage: 20 # optional for weapons, prohibited for non-weapons
-    level: 8 # optional for non-weapons, defaults to not-visible / 0
+    damage: 20 # optional for weapons
+    level: 8 # optional for non-weapons, defaults to 0
     tier: CRAFTED # optional for non-weapons, defaults to not-visible
     lore: # optional
     - '&2The <name> is a very rare sword that deals massive amounts of damage.'
