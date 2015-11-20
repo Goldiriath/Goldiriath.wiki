@@ -37,26 +37,32 @@ The attack damage includes a modifier regarding the environment a player is in. 
 * `0.6` in mountain areas.
 
 ##### Effective Damage ######
-The _effective damage_ is the damage that a mob or player receives during an attack. This damage is calculated as such.
+The _effective damage_ is the damage that a mob or player receives during an attack. This damage is `1` at minimum. The `effective damage` is calculated as such.
 
-`f = max((a - d), 0) * r * o`
+`f = max(d * r * o, 1)`
 * Where `f` is the effective damage of the attack.
-* Where `d` is the combined base defense of all equipped armor pieces.
-* Where `r` is a defense's effective armor modifier.
+* Where `d` is a defense's armor modifier.
 * Where `o` is a defense's inventory modifier.
 * Where `max(a,b)` is the [maximum function](http://www.fon.hum.uva.nl/praat/manual/Formulas_4__Mathematical_functions.html).
 
-###### Base Defense ######
-Each armor piece has a _base defense_. For most low to mid level armor pieces, this will be 0. When a mob or player receives damage, this damage is first subtracted before any other modifiers are multiplied. When multiple armor pieces with a non-zero base defense are equipped. They are all subtracted.
-
 ###### Armor Modifier #######
-The effective damage includes a modifier for all equipped armor pieces. Because a player has multiple armor pieces, the armor modifier is calculated as follows.
+The effective damage includes a modifier for all equipped armor pieces. Because a player has multiple armor 
+pieces, the armor modifier needs to be computed as described below.
 
-`r = Σ(p * (p/m)) / c`
-* Where `r` is the effective armor modifier.
-* Where `p` is the armor modifier for each armor piece of all equipped armor pieces.
-* Where `c` is the number of equipped armor pieces.
-* Where `m` is the highest armor modifier of all equipped armor pieces.
+Each armor piece has a _base defense_. For most items, this will be a value between 0 and 400. A player's _total base defense_ is calculated as followed:
+
+`t = w + x + y + z`
+* Where `t` is the total base defense.
+* Where `w` is the base defense for the equipped helmet.
+* Where `x` is the base defense for the equipped chestplate.
+* Where `y` is the base defense for the equipped leggings.
+* Where `z` is the base defense for the equipped boots.
+
+The armor modifier can then be calculated as followed:
+
+`d = 1 - (t / (t + 300))`
+* Where `d` is the armor modifier.
+* Where `t` is the calculated total base defense.
 
 ###### Inventory Modifier ######
 The effective damage includes a modifier for the currently equipped and applicable items in a player's inventory. These may include rings specialized armor and staffs. If multiple damage altering items are equipped, these modifiers are multiplied.
