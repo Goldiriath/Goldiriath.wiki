@@ -12,18 +12,12 @@ With `x` being the XP and `g(x)` being the calculated level that can be acquired
 Max XP: `f(50) = 122500`.
 
 **Example**
-Player "Notch" is leveling from level 13 to level 14
-
-Current XP: `f(13) = 7800`
-
-Next level XP: `f(14) = 9100`
-
+* Player "Notch" is leveling from level 13 to level 14  
+Current XP: `f(13) = 7800`  
+Next level XP: `f(14) = 9100`  
 Required XP: `f(14) - f(13) = 9100 - 7800 = 1300`
-
-Player "Jeb_" has 15800 XP.
-
-Current level: `g(15800) = 17.2834 -> 17`
-
-Level XP: `15800 - f(17) = 500`
-
+  
+* Player "Jeb_" has 15800 XP.  
+Current level: `g(15800) = 17.2834 -> 17`  
+Level XP: `15800 - f(17) = 500`  
 XP To next level: `f(18) - f(17) - 500 = 1300`
