@@ -6,6 +6,9 @@ All in-game items have a _base damage_. Unless an item's base damage value is pr
 
 If an item level is not present, it defaults to `0`. If an item tier is not present, it defaults to `NORMAL`.
 
+* 10 hits
+* Base damage +- 10
+
 _The formula for calculating an item's base damage is yet to be defined._
 
 `b = [formula to be defined]`
