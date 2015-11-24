@@ -18,7 +18,7 @@ tables:
     boss:
         '1':
             drops:
-            - 50 1
+            - 1 50
             items:
             - group elite_good 1
     some_id:
