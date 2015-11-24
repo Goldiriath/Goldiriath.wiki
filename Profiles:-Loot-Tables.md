@@ -14,7 +14,7 @@ groups:
     - 4 diamond_sword
     - 5 golden_shovel
 
-tables:
+profiles:
     boss:
         '1':
             drops:
