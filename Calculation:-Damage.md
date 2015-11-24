@@ -63,7 +63,7 @@ Each armor piece has a _base defense_. For most items, this will be a value betw
 
 The armor modifier can then be calculated as followed:
 
-`d = 1 - (t / (t + 300))`
+`d = 1 - (t / (t + 2000))`
 * Where `d` is the armor modifier.
 * Where `t` is the calculated total base defense.
 
