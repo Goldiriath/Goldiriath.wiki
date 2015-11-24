@@ -8,6 +8,7 @@ There are currently 4 item tiers available for use:
 * BATTERED
 * NORMAL
 * CRAFTED
+* RARE
 * LEGENDARY
 
 ##### Item damage #####
