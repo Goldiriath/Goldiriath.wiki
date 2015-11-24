@@ -30,4 +30,4 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * clouds0034
 
 ##### possible in-game music #####
-*[@TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
+* [@TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
