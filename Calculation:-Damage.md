@@ -11,7 +11,7 @@ If an item level is not present, it defaults to `0`. If an item tier is not pres
 
 _The formula for calculating an item's base damage is yet to be defined._
 
-`b = 10 + T * 1.1^lvl
+`b = 10 + T * 1.1^lvl`
 
 Where `b` is the base damage of a weapon.
 
