@@ -11,9 +11,19 @@ If an item level is not present, it defaults to `0`. If an item tier is not pres
 
 _The formula for calculating an item's base damage is yet to be defined._
 
-`b = 10 + T * 1.1^lvl`
+`b = 10 + T * 1.1^l`
 
 Where `b` is the base damage of a weapon.
+Where `T` it the tier multiplier
+Where `l` is the level of the item
+
+#### Tier Multiplier ####
+the Tier Multiplier is different for each tier:
+Battered: `0.65`
+Normal: `1`
+Crafted: `1.1`
+Rare: `1.21`
+Legendary: `1.33`
 
 ##### Attack Damage #####
 When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
