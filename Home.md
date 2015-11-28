@@ -2,9 +2,9 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 
 ### Roadmap ###
 * Current Status: **Pre-Alpha**
-* Reaching **Alpha** by October 2015
-* Reaching **Closed Beta** by January 2016
-* Reaching **Open Beta** by March 2016
+* Reaching **Alpha** Soon
+* Reaching **Closed Beta** in a while
+* Reaching **Open Beta** after some time
 
 
 ### Goldiriath Staff ###
