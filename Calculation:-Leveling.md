@@ -2,12 +2,13 @@ Levels are calculated as such
 
 `f(x) = 50*(x-1)*x`
 
-With `x` being the designated level and `f(x)` being the calculated XP necessary for that level.
+* With `x` being the designated level.
+* `f(x)` being the calculated XP necessary for that level.
+
 The formula for calculating a player's level is as follows:
-
 `g(x) = 0.1*(sqrt(2*x+25)+5)`
-
-With `x` being the XP and `g(x)` being the calculated level that can be acquired with that XP.
+* With `x` being the XP.
+* With `g(x)` being the calculated level that can be acquired with that XP.
 
 Max XP: `f(50) = 122500`.
 
