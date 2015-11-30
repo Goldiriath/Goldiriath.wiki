@@ -17,6 +17,6 @@ Next level XP: `f(14) = 9100`
 Required XP: `f(14) - f(13) = 9100 - 7800 = 1300`
   
 * Player "Jeb_" has 15800 XP.  
-Current level: `g(15800) = 17.2834 -> 17`  
-Level XP: `15800 - f(17) = 500`  
-XP To next level: `f(18) - f(17) - 500 = 1300`
+Current level: `g(15800) = 18.2834 -> 18`  
+Level XP: `15800 - f(18) = 500`  
+XP To next level: `f(19) - f(18) - 500 = 1300`
