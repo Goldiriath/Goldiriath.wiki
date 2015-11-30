@@ -1,6 +1,6 @@
 Here is an example loot table profile config.
 
-**loottable.yml**
+**loot.yml**
 ```yaml
 
 groups:
