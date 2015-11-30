@@ -13,9 +13,9 @@ _The formula for calculating an item's base damage is yet to be defined._
 
 `b = 10 + T * 1.1^l`
 
-Where `b` is the base damage of a weapon.
-Where `T` it the tier multiplier
-Where `l` is the level of the item
+* Where `b` is the base damage of a weapon.
+* Where `T` it the tier multiplier
+* Where `l` is the level of the item
 
 #### Tier Multiplier ####
 the Tier Multiplier is different for each tier:
