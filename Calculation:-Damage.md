@@ -37,8 +37,8 @@ The attack damage includes a modifier for the currently equipped and applicable 
 The attack damage includes a modifier regarding the environment a player is in. This modifier is:
 * `0.9` at night
 * `1.05` at daytime in friendly grounds (captured fortress, village, etc).
-* `0.7` at daytime in snowy conditions.
-* `0.6` at daytime in mountain areas.
+* `0.7` at any time in snowy conditions.
+* `0.6` at any time in mountain areas.
 * `1.0` in all other conditions.
 
 ##### Effective Damage ######
