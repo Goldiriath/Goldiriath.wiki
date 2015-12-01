@@ -1,29 +1,23 @@
 
 ##### Base Damage #####
 All in-game items have a _base damage_. Unless an item's base damage value is predefined (see [[Custom Items]]), this value is calculated from the following item properties:
-* The item's level, if present
-* The item's tier, if present
 
-If an item level is not present, it defaults to `0`. If an item tier is not present, it defaults to `NORMAL`.
+If an item level is not present, it defaults to `0`.
+If an item tier is not present, it defaults to `NORMAL`.
 
-* 10 hits
-* Base damage +- 10
-
-_The formula for calculating an item's base damage is yet to be defined._
-
-`b = 10 + T * 1.1^l`
+`b = 10 + t * 1.1^l`
 
 * Where `b` is the base damage of a weapon.
-* Where `T` it the tier multiplier
-* Where `l` is the level of the item
+* Where `T` it the tier modifier, or `1` if not present.
+* Where `l` is the level of the item, or `0` if not present.
 
-#### Tier Multiplier ####
-the Tier Multiplier is different for each tier:
-Battered: `0.65`
-Normal: `1`
-Crafted: `1.1`
-Rare: `1.21`
-Legendary: `1.33`
+###### Tier Multiplier ######
+Base damage factors in a modifier for the item's tier. The modifier is predefined and differs per tier:
+* Battered: `0.80`
+* Normal: `1`
+* Crafted: `1.1`
+* Rare: `1.21`
+* Legendary: `1.33`
 
 ##### Attack Damage #####
 When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
