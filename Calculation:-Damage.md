@@ -35,11 +35,11 @@ The attack damage includes a modifier for the currently equipped and applicable 
 
 ###### Environmental Modifier #######
 The attack damage includes a modifier regarding the environment a player is in. This modifier is:
-* `1.05` in friendly grounds (captured fortress, village, etc).
-* `1.0` in daylight.
-* `0.9` at night. 
-* `0.7` in snowy conditions.
-* `0.6` in mountain areas.
+* `0.9` at night
+* `1.05` at daytime in friendly grounds (captured fortress, village, etc).
+* `0.7` at daytime in snowy conditions.
+* `0.6` at daytime in mountain areas.
+* `1.0` in all other conditions.
 
 ##### Effective Damage ######
 The _effective damage_ is the damage that a mob or player receives during an attack. This damage is `1` at minimum. The `effective damage` is calculated as such.
@@ -59,7 +59,7 @@ Each armor piece has a _base defense_. For most items, this will be a value betw
 `t = h + c + l + b`
 * Where `t` is the total base defense.
 * Where `h` is the base defense for the equipped helmet.
-* Where `c` is the base defense for the equipped chestplate.
+* Where `c` is the base defense for the equipped chest plate.
 * Where `l` is the base defense for the equipped leggings.
 * Where `b` is the base defense for the equipped boots.
 
