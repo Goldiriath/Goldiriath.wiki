@@ -5,10 +5,9 @@ All in-game items have a _base damage_. Unless an item's base damage value is pr
 If an item level is not present, it defaults to `0`.
 If an item tier is not present, it defaults to `NORMAL`.
 
-`b = 10 + t * 1.1^l`
-
-* Where `b` is the base damage of a weapon.
-* Where `T` it the tier modifier, or `1` if not present.
+`b = 10 + t * (1.1)^l`
+* Where `b` is the base damage of the weapon.
+* Where `t` it the tier modifier, or `1` if not present.
 * Where `l` is the level of the item, or `0` if not present.
 
 ###### Tier Multiplier ######
@@ -23,7 +22,6 @@ Base damage factors in a modifier for the item's tier. The modifier is predefine
 When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
 
 `a = b * s * i * e`
-
 * Where `a` is a weapon's attack damage.
 * Where `s` is an attack's skill modifier.
 * Where `i` is an attack's inventory modifier.
@@ -58,12 +56,12 @@ pieces, the armor modifier needs to be computed as described below.
 
 Each armor piece has a _base defense_. For most items, this will be a value between 0 and 400. A player's _total base defense_ is calculated as followed:
 
-`t = w + x + y + z`
+`t = h + c + l + b`
 * Where `t` is the total base defense.
-* Where `w` is the base defense for the equipped helmet.
-* Where `x` is the base defense for the equipped chestplate.
-* Where `y` is the base defense for the equipped leggings.
-* Where `z` is the base defense for the equipped boots.
+* Where `h` is the base defense for the equipped helmet.
+* Where `c` is the base defense for the equipped chestplate.
+* Where `l` is the base defense for the equipped leggings.
+* Where `b` is the base defense for the equipped boots.
 
 The armor modifier can then be calculated as followed:
 
