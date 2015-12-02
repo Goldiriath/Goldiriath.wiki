@@ -9,9 +9,9 @@ groups:
     elite_good:
     - diamond_sword
     - _goliath
-    - 2 golden_shovel
+    - 2 golden_spade
     elite_bad:
-    - 4 diamond_sword
+    - 4 diamond_spade
     - 5 gold_shovel
 
 profiles:
