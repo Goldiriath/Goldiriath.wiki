@@ -12,7 +12,7 @@ groups:
     - 2 golden_shovel
     elite_bad:
     - 4 diamond_sword
-    - 5 golden_shovel
+    - 5 gold_shovel
 
 profiles:
     boss:
@@ -28,7 +28,7 @@ profiles:
             - 2 40
             - 3 10
             items:
-            - 1 wooden_sword 20
+            - 1 wood_sword 20
             - 64 dirt 30
             - 1 diamond_sword 3
         '54':
