@@ -22,7 +22,6 @@ meta:
     description: |
         Ashenvale is being invaded by zombies!
         Save the town by killing zombies in the area.
-    ask: true # If false, this quest will be auto-accepted if all requirements are met and one of the triggers is triggered
 
 requirements:
 - global health_and_mana # Apply all requirements from the global "health_and_mana"
