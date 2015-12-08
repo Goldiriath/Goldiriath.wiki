@@ -4,10 +4,17 @@ All in-game items have a _base damage_. Unless an item's base damage value is pr
 If an item level is not present, it defaults to `0`.
 If an item tier is not present, it defaults to `NORMAL`.
 
-`b = 10 + t * (1.1)^l`
+`b = 10 + m * t * (1.1)^l`
 * Where `b` is the base damage of the weapon.
+* Where `i` is the material modifier of the weapon.
 * Where `t` it the tier modifier, or `1` if not present.
 * Where `l` is the level of the item, or `0` if not present.
+
+###### Material Modifier ######
+* BOW: `1.1`
+* SHEARS: `0.8`
+* WAND: `1.025`
+* All other: `1.0`
 
 ###### Tier Multiplier ######
 Base damage factors in a modifier for the item's tier. The modifier is predefined and differs per tier:
