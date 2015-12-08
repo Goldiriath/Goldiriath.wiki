@@ -1,4 +1,3 @@
-
 ##### Base Damage #####
 All in-game items have a _base damage_. Unless an item's base damage value is predefined (see [[Custom Items]]), this value is calculated from the following item properties:
 
@@ -44,31 +43,11 @@ The attack damage includes a modifier regarding the environment a player is in. 
 ##### Effective Damage ######
 The _effective damage_ is the damage that a mob or player receives during an attack. This damage is `1` at minimum. The `effective damage` is calculated as such.
 
-`f = max(d * r * o, 1)`
+`f = max(d * r * i, 1)`
 * Where `f` is the effective damage of the attack.
-* Where `d` is a defense's armor modifier.
-* Where `o` is a defense's inventory modifier.
+* Where `d` is a defense's armor modifier. See [[Calculation: Armor]]
+* Where `i` is a defense's inventory modifier.
 * Where `max(a,b)` is the [maximum function](http://www.fon.hum.uva.nl/praat/manual/Formulas_4__Mathematical_functions.html).
-
-###### Armor Modifier #######
-The effective damage includes a modifier for all equipped armor pieces. Because a player has multiple armor 
-pieces, the armor modifier needs to be computed as described below.
-
-Each armor piece has a _base defense_. For most items, this will be a value between 0 and 1000. A armor piece's base defense is calculated as such:
-
-`b = 1 + 10 * 1.08306^(l-1) * t * h`
-* Where `b` is an armor piece's defense.
-* Where `l` is an armor piece's level.
-* Where `t` is an armor piece's tier modifier.
-* Where `h` is an armor piece's heaviness modifier.
-
-When the player has equipped armor, the total base defense can be calculated by summing the armor values of each individual armor piece.
-
-The armor modifier can then be calculated as follows:
-
-`d = 1 - (b / (b + 2000))`
-* Where `d` is the armor modifier.
-* Where `b` is the calculated total base defense.
 
 ###### Inventory Modifier ######
 The effective damage includes a modifier for the currently equipped and applicable items in a player's inventory. These may include rings specialized armor and staffs. If multiple damage altering items are equipped, these modifiers are multiplied.
