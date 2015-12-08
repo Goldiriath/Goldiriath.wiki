@@ -18,11 +18,11 @@ If an item tier is not present, it defaults to `NORMAL`.
 
 ###### Tier Multiplier ######
 Base damage factors in a modifier for the item's tier. The modifier is predefined and differs per tier:
-* Battered: `0.80`
-* Normal: `1`
-* Crafted: `1.1`
-* Rare: `1.21`
-* Legendary: `1.33`
+* BATTERED: `0.80`
+* NORMAL: `1`
+* CRAFTED: `1.1`
+* RARE: `1.21`
+* LEGENDARY: `1.33`
 
 ##### Attack Damage #####
 When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
