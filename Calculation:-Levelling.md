@@ -1,4 +1,4 @@
-##### Player level ##### 
+##### Player level #####
 A player's level is calculated as such calculated as such:  
 `f(x) = 50*(x-1)*x`
 * With `x` being the designated level.
