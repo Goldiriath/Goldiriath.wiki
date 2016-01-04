@@ -8,6 +8,7 @@
 * [[Custom Items]]
 * [[Dialogs]]
 * [[Quests]]
+* [[Inventory]]
 * Profiles
   * [[Loot Tables]]
   * [[Mob Spawns]]
