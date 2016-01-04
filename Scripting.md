@@ -1,6 +1,30 @@
 Scripting is a feature of Goldiriath that aids in the creation of dynamic and intractable systems. Scripts are used in the creation of both quests and dialogs. Scripts are designed to be generic and universal so they can be reused. Below follows an overview of the scripting system Goldiriath provides. Some examples are provided to aid with script creation.
 
-**Scripts**
-A script is at the most fundamental level a list of actions to execute. These actions are usually dubbed _script items_ and several types of these script items exist and each type serves a single purpose. For example, there exist a script item to add XP to a player, a script item to start a quest and a script item to manage money.
+**Scripts**  
+A script is at the most fundamental level a list of actions to execute. These actions are usually dubbed _script items_ and several types of these script items exist and each type serves a single purpose. For example, there exist a script item to add XP to a player, a script item to start a quest and a script item to manage money. Each script line starts with an integer which defines the script item's delay. This delay is provided in the form of a non-negative integer representing the in-game ticks before th
+
+Script          | Usage                              | Description
+--------------- | ---------------------------------- | --------------------------------------------------
+item            | `item <itemdef>`                   | Gives the player an item. Can also be used to give the player custom items.
+flag            | `flag <add | sub> <flag> <amount>` | Adds or subtracts the given amount of a flag for a player.
+skillpoint      | `skillpoint <amount>`              | Gives a player the said amount of skillpoints.
+money           | `money <add | sub> <amount>`       | Adds or subtract the given amount of money for a player.
+command         | `command <command>`                | Executes the given command as the console.
+quest           | `quest <quest> <stage>>`           | Triggers the given stage in for the given quest.
+zap (quest)     | `zap <stage>`                      | Triggers the given stage in the current quest script.
+zap (dialog)    | `zap <dialog>`                     | Triggers the given dialog in the current dialog script.
+out (dialog)    | `out <sound> <message>`            | Shows the given message as the current NPC in the current dialog.
+option (dialog) | `option <option>                   | Shows the given dialog option in the current dialog script.
+xp              | `xp <add | sub> <amount>`          | Adds or subtracts the given amount of XP for a player.
+note            | `note <message>`                   | Shows an informational message to a player.
+
+**Examples**
+```yaml
+---
+
+
+
+
+
 
 
