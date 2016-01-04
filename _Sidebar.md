@@ -9,6 +9,7 @@
 * [[Dialogs]]
 * [[Quests]]
 * [[Inventory]]
+* [[Scripting]]
 * Profiles
   * [[Loot Tables]]
   * [[Mob Spawns]]
