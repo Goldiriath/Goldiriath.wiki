@@ -14,7 +14,7 @@ quest           | `quest <quest> <stage>>`           | Triggers the given stage 
 zap (quest)     | `zap <stage>`                      | Triggers the given stage in the current quest script.
 zap (dialog)    | `zap <dialog>`                     | Triggers the given dialog in the current dialog script.
 out (dialog)    | `out <sound> <message>`            | Shows the given message as the current NPC in the current dialog.
-option (dialog) | `option <option>                   | Shows the given dialog option in the current dialog script.
+option (dialog) | `option <option>`                  | Shows the given dialog option in the current dialog script.
 xp              | `xp <add | sub> <amount>`          | Adds or subtracts the given amount of XP for a player.
 note            | `note <message>`                   | Shows an informational message to a player.
 
