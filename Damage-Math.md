@@ -52,7 +52,7 @@ The _effective damage_ is the damage that a mob or player receives during an att
 
 `f = max(d * r * i, 1)`
 * Where `f` is the effective damage of the attack.
-* Where `d` is a defense's armor modifier. See [[Calculation: Armor]]
+* Where `d` is a defense's armor modifier. See [[Armor Math]]
 * Where `i` is a defense's inventory modifier.
 * Where `max(a,b)` is the [maximum function](http://www.fon.hum.uva.nl/praat/manual/Formulas_4__Mathematical_functions.html).
 
