@@ -4,7 +4,7 @@
   * [[Armor Math]]
   * [[Damage Math]]
   * [[Health Math]]
-  * [[Levelling Math]]
+  * [[XP Math]]
 * [[Custom Items]]
 * [[Dialogs]]
 * [[Quests]]
