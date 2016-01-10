@@ -1,5 +1,5 @@
 ##### Item material ######
-For weapons: Unless a `type` value is present, material type defaults, defaults to calculated type (see [[Damage Calculation]]).
+For weapons: Unless a `type` value is present, material type defaults, defaults to calculated type (see [[Damage Math]]).
 
 All usable materials can be found [here](https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Material.java).
 
@@ -12,7 +12,7 @@ There are currently 4 item tiers available for use:
 * LEGENDARY
 
 ##### Item damage #####
-Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [[Damage Calculation]]).
+Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [[Damage Math]]).
 
 ---
 ##### Example tier configuration ######
