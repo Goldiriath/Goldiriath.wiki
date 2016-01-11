@@ -18,8 +18,9 @@ items:
 - 5 DIAMOND 110 sell
 
 stores:
-  npc: 54 # Citizens ID
-  type: both # also "buy" or "sell" for buy-only and sell-only
-  ignores:
-  - DIRT
+  town1:
+    npc: 54 # Citizens ID
+    type: both # also "buy" or "sell" for buy-only and sell-only
+    ignores:
+    - DIRT
 ```
