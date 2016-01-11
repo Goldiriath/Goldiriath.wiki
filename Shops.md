@@ -2,7 +2,7 @@ Work in progress..
 
 **shops/generalstore.yml**
 ```yaml
-# Multiplier which defines how much lower items will sell for.
+# Multiplier which defines how much lower this shop will buy items for.
 markdown: 0.8
 items:
 - 1 WOOD 5
