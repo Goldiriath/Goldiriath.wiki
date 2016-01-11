@@ -16,11 +16,8 @@ items:
 - 5 SAND 12
 - 1 DIAMOND 20 sell
 - 5 DIAMOND 110 sell
-```
 
-```yaml
-town1_generalstore:
-  profile: generalstore
+stores:
   npc: 54 # Citizens ID
   type: both # also "buy" or "sell" for buy-only and sell-only
   ignores:
