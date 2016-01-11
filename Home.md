@@ -6,14 +6,11 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * Reaching **Closed Beta** in a while
 * Reaching **Open Beta** after some time
 
-
-### Goldiriath Staff ###
-* [@cashenkes](https://github.com/cashenkes) - Community Manager
+##### Creative Director #####
 * [@derpfacedirk](https://github.com/derpfacedirk) - Creative Director
-* [@JeromSar](https://github.com/JeromSar)
-* [@Breesboar](https://github.com/Breesboar)
-* [@ZoltarV](https://github.com/ZoltarV)
-* clouds0034
+
+##### Community Manager #####
+* [@cashenkes](https://github.com/cashenkes)
 
 ##### Programming #####
 * [@JeromSar](https://github.com/JeromSar) - Lead Development
@@ -22,7 +19,7 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 ##### Additional Programming #####
 * [@Awesome2K](https://github.com/Awesome2K)
 
-##### Building #####
+##### Architecture #####
 * [@Breesboar](https://github.com/Breesboar) - Lead Architect
 * [@cashenkes](https://github.com/cashenkes)
 * [@ZoltarV](https://github.com/ZoltarV)
