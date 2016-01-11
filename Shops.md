@@ -21,6 +21,7 @@ items:
 ```yaml
 town1_generalstore:
   profile: generalstore
+  npc: 54 # Citizens ID
   type: both # also "buy" or "sell" for buy-only and sell-only
   ignores:
   - DIRT
