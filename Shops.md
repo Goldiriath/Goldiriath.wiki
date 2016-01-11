@@ -4,7 +4,7 @@ Work in progress..
 ```yaml
 # Multiplier which defines how much lower this shop will buy items for.
 exchange: 0.8
-items:
+products:
 - 1 WOOD 5
 - 5 WOOD 30
 # This shop will only buy planks from players (and never sell them).
