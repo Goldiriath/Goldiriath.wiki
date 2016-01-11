@@ -15,19 +15,23 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * [@ZoltarV](https://github.com/ZoltarV)
 * clouds0034
 
-##### Development Team #####
+##### Programming #####
 * [@JeromSar](https://github.com/JeromSar) - Lead Development
 * [@derpfacedirk](https://github.com/derpfacedirk)
 
-##### Building Team #####
+##### Additional Programming #####
+* [@Awesome2K](https://github.com/Awesome2K)
+
+##### Building #####
 * [@Breesboar](https://github.com/Breesboar) - Lead Architect
 * [@cashenkes](https://github.com/cashenkes)
 * [@ZoltarV](https://github.com/ZoltarV)
 
-##### Lore Team #####
+##### Lore #####
 * [@derpfacedirk](https://github.com/derpfacedirk) - Lead Lore
 * [@Breesboar](https://github.com/Breesboar)
 * clouds0034
 
-##### possible in-game music #####
-* [@TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
+##### Music #####
+* [TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
+* [Approaching Nirvana](https://www.youtube.com/channel/UC9EzN5XNxhxqHZevM9kSuaw)
