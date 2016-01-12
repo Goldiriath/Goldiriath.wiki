@@ -8,6 +8,7 @@
 * [[Custom Items]]
 * [[Dialogs]]
 * [[Quests]]
+* [[Shops]]
 * [[Inventory]]
 * [[Scripting]]
 * Profiles
