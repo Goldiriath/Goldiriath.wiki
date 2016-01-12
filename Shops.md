@@ -24,6 +24,6 @@ shops:
   town1:
     npc: 54 # Citizens ID
     type: both # also "buy" or "sell" for buy-only and sell-only
-    ignores:
+    ignore:
     - DIRT
 ```
