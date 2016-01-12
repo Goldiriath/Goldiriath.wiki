@@ -20,7 +20,7 @@ products:
 - 1 DIAMOND 20 sell
 - 5 DIAMOND 110 sell
 
-stores:
+shops:
   town1:
     npc: 54 # Citizens ID
     type: both # also "buy" or "sell" for buy-only and sell-only
