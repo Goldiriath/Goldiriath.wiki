@@ -29,7 +29,6 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 
 ##### Lore #####
 * [@derpfacedirk](https://github.com/derpfacedirk) - Lead Lore
-* [@Breesboar](https://github.com/Breesboar)
 * clouds0034
 
 ##### Music #####
