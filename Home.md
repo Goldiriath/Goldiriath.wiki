@@ -12,6 +12,9 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 ##### Community Manager #####
 * [@cashenkes](https://github.com/cashenkes)
 
+##### Social Media #####
+* Kyle
+
 ##### Programming #####
 * [@JeromSar](https://github.com/JeromSar) - Lead Programming
 * [@derpfacedirk](https://github.com/derpfacedirk)
