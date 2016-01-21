@@ -5,11 +5,11 @@ Work in progress..
 # Multiplier which defines how much lower this shop will buy items for.
 exchange: 0.8
 products:
-- 1 WOOD 5
-- 5 WOOD 30
+- 1 LOG 5
+- 5 LOG 30
 # This shop will only buy planks from players (and never sell them).
 # Note: The value of planks is 200, but the actual buying price is 0.8 * 200 = 160!
-- 10 PLANK 200 buy
+- 10 WOOD 200 buy
 - 1 STONE 2
 - 5 STONE 15
 - 1 DIRT 1
