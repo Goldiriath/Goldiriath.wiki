@@ -44,8 +44,8 @@ dialogs:
         script:
         - '0 flag joepassive add 3'
         - '0 out joe_hello Hello, I''m Joe, the local farmer!'
-        - '10 out joe_helpme Do you want to help me bake a cake?'
-        - '10 note You are about to accept a quest'
+        - '30 out joe_helpme Do you want to help me bake a cake?'
+        - '15 note You are about to accept a quest'
         - '0 option helpme'
 
     # The player's busy
@@ -61,17 +61,17 @@ dialogs:
         - '0 out joe_great Great! Thanks so much for helping'
         - '5 quest test entry'
         - '0 note You just started the test quest!'
-        - '5 zap quest_items'
+        - '35 zap quest_items'
     
     # List quest items
     quest_items:
         script:
         - '0 out joe_items_wheat First, I''ll need some wheat to form the foundation of my cake'
-        - '20 out joe_items_wheat2 I think about 3 wheat will do'
-        - '10 out joe_items_eggs Then, I need you to get me 2 eggs'
-        - '12 out joe_items_milk Lastly, I''ll need to get a bucket of milk, to finish my cake'
-        - '10 out joe_eggs Alright, first, grab me 3 wheat'
-        - '10 out joe_eggs2 Come back to me once you have the materials.'
+        - '30 out joe_items_wheat2 I think about 3 wheat will do'
+        - '30 out joe_items_eggs Then, I need you to get me 2 eggs'
+        - '30 out joe_items_milk Lastly, I''ll need to get a bucket of milk, to finish my cake'
+        - '35 out joe_eggs Alright, first, grab me 3 wheat'
+        - '30 out joe_eggs2 Come back to me once you have the materials.'
         - '0 quest test wheat'
     
     ##
@@ -84,8 +84,9 @@ dialogs:
         - quest test wheat
         - item wheat 3
         script:
-        - '0 out joe_wheat Great work!'
-        - '10 out joe_wheat2 Now, please fetch me 2 eggs'
+        - '0 item remove wheat 3'
+        - '5 out joe_wheat Great work!'
+        - '40 out joe_wheat2 Now, please fetch me 2 eggs'
         - '0 quest test eggs'
         
     # The player is still looking for wheat
@@ -105,6 +106,7 @@ dialogs:
         - quest test eggs
         - item egg 2
         script:
+        - '0 item remove egg 2'
         - '0 out joe_eggs Yes, Finally!'
         - '10 out joe_eggs2 Now, to top it off, please get me a bucket of milk.'
         - '10 out joe_eggs_talk Talk to me again when you have that.'
@@ -127,6 +129,7 @@ dialogs:
         - quest test milk
         - item milk_bucket 1
         script:
+        - '0 item remove milk_bucket 1'
         - '0 out joe_milk Yes, all of the ingredients of my cake are here!'
         - '10 zap quest_thanks'
         
@@ -147,14 +150,14 @@ dialogs:
     quest_thanks:
         script:
         - '0 out joe_thanks As a token of appreciation, I''d like to give you this amulet.'
-        - '10 out joe_thanks It was once my mother''s, and has thusfar brought me great strength.'
-        - '5 item _joe_amulet'
-        - '0 note Amulet of strenght was added to your inventory'
-        - '0 xp add 2000'
-        - '0 money add 150'
-        - '0 skillpoint 2'
-        - '0 note You gained 2000 XP'
-        - '0 quest test complete'
+        - '30 out joe_thanks It was once my mother''s, and has thusfar brought me great strength.'
+        - '50 item add _joe_amulet 1'
+        - '10 note Amulet of strength was added to your inventory'
+        - '20 xp add 2000'
+        - '20 note You gained 2000 XP'
+        - '20 money add 150'
+        - '20 skillpoint 2'
+        - '20 quest test complete'
     
     ##
     ## Passives
@@ -168,8 +171,8 @@ dialogs:
         script:
         - '0 flag joecake reset'
         - '0 out joe_quest_passive Hello, thank you for helping!'
-        - '10 out joe_quest_cake Here''s some cake, because you helped me bake my first!'
-        - '5 item cake'
+        - '20 out joe_quest_cake Here''s some cake, because you helped me bake my first!'
+        - '10 item add cake 1'
         - '0 note The farmer hands you a cake'
 
     # Tell players to come back later if they're not getting cake yet
@@ -179,12 +182,13 @@ dialogs:
         script:
         - '0 flag joecake add 1'
         - '0 out joe_quest_passive Hello, thank you for helping!'
-        - '10 out joe_quest_passive2 If you come back later, I might have some cake for you'
+        - '20 out joe_quest_passive2 If you come back later, I might have some cake for you'
 
     # This will trigger for 2 times when the player said 'no thanks' on the quest offer'
     passive:
         script:
         - '0 flag joepassive remove 1'
         - '5 out joe_hello Hello, I''m, Joe, the farmer!'
+
 
 ```
