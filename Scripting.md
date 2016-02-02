@@ -23,7 +23,7 @@ note            | `note <message>`                         | Shows an informatio
 somequeststage:
 - '10 note You are now starting a quest!'
 - '10 note quest bakesomecake start'
-- '0 item _firestonering'
+- '0 item give _firestonering 1'
 - '0 skillpoint 1'
 - '5 flag quest
 - '0 say <name> has started the quest!'
