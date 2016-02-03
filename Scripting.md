@@ -5,7 +5,7 @@ A script is at the most fundamental level a list of actions to execute. These ac
 
 Script          | Usage                              | Description
 --------------- | ---------------------------------------- | --------------------------------------------------
-item            | `item <give | take> <item> <amount>`     | Gives the player an item. Can also be used to give the player custom items.
+item            | `item <add | remove> <item> <amount>`     | Gives the player an item. Can also be used to give the player custom items.
 flag            | `flag <add | sub | set> <flag> <amount>` | Adds or subtracts the given amount of a flag for a player.
 skillpoint      | `skillpoint <amount>`                    | Gives a player the said amount of skillpoints.
 money           | `money <add | sub> <amount>`             | Adds or subtract the given amount of money for a player.
