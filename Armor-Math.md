@@ -20,8 +20,8 @@ Each armor piece has a _base defense_. For most items, this will be a value betw
 When the player has equipped armor, the total base defense can be calculated by summing the armor values of each individual armor piece.
 
 ###### Heaviness Modifier ######
-* LIGHT: `0.5`
-* HEAVY: `1.0`
+* LIGHT: `1.0`
+* HEAVY: `1.5`
 
 ###### Tier Modifier ######
 * BATTERED: `0.7`
