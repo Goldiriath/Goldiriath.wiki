@@ -11,6 +11,6 @@ Below follows the development scheme for Goldiriath. All developers should adher
   * Meet all requirements of _Other branches_.
 
 * Other branches are development branches. When other branches meet all requirements of the `staging` branch, this branch is merged into the `staging` branch. Other branches are used for the development of new features, bug squashing and other contributions. The source on other branches are guaranteed to:
-  * Compile without compile time errors.
+  * Compile without compile time errors, unless the last commit on the branch is either prefixed with _[Bleeding]_ or _[WIP]_.
   * Show no errors at server start, unless the last commit on the branch is prefixed with _[Bleeding]_.
 
