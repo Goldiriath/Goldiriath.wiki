@@ -2,7 +2,7 @@
 A player's level is calculated as such calculated as such:  
 `f(x) = 50*(x-1)*x`
 * With `x` being the designated level.
-* `f(x)` being the calculated XP necessary for that level.
+* With `f(x)` being the calculated XP necessary for that level.
 
 Max XP: `f(50) = 122500`.
 
