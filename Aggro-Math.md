@@ -1,4 +1,6 @@
-A player's exposure value is calculated as such:
+##### Exposure ######
+
+A player's exposure is calculated as such:
 
 `f(x, m) = (15 / x) + min(0.5, (0.1 * m)`
 
@@ -7,6 +9,8 @@ A player's exposure value is calculated as such:
 * With `f(...)` being the exposure value for the given player.
 
 When the exposure modifier is greater or equal to `1.0`, the mob is able to attack the player.
+
+##### Aggro #####
 
 A mob-perceived aggro value for a player is calculated as such:
 
