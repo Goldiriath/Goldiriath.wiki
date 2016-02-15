@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Development Scheme]]
 * Math
   * [[Aggro Math]]
   * [[Armor Math]]
@@ -16,3 +15,4 @@
 * [[Shops]]
 * [[Inventory]]
 * [[Custom Items]]
+* [[Development Scheme]]
