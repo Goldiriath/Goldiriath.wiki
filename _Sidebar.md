@@ -6,13 +6,13 @@
   * [[Damage Math]]
   * [[Health Math]]
   * [[XP Math]]
-* [[Custom Items]]
 * Questing
   * [[Scripting]]
   * [[Dialogs]]
   * [[Quests]]
-* [[Shops]]
-* [[Inventory]]
 * Profiles
   * [[Loot Tables]]
   * [[Mob Spawns]]
+* [[Shops]]
+* [[Inventory]]
+* [[Custom Items]]
