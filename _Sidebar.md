@@ -7,11 +7,12 @@
   * [[Health Math]]
   * [[XP Math]]
 * [[Custom Items]]
-* [[Dialogs]]
-* [[Quests]]
+* Questing
+  * [[Scripting]]
+  * [[Dialogs]]
+  * [[Quests]]
 * [[Shops]]
 * [[Inventory]]
-* [[Scripting]]
 * Profiles
   * [[Loot Tables]]
   * [[Mob Spawns]]
