@@ -2,7 +2,7 @@
 
 A player's exposure is calculated as such:
 
-`f(x, m) = (15 / x) + min(0.5, (0.1 * m)`
+`f(x, m) = (15 / x) + min(0.5, (0.1 * m))`
 
 * With `x` being the distance between the mob and the player.
 * With `m` being the amount of mobs the player is assailing.
