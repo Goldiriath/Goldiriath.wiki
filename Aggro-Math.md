@@ -14,7 +14,7 @@ When the exposure modifier is greater or equal to `1.0`, the mob is able to atta
 
 A mob-perceived aggro value for a player is calculated as such:
 
-`g(d, h, x, s, m) = max(1, (d / h) + 1) * max(0.2, s) * (1 / x) * (2 - (min(4/ m) / 4))`
+`g(d, h, x, s, m) = max(1, (d / h) + 1) * max(0.2, s) * (1 / x) * (2 - (min(4, m) / 4))`
 
 * With `d` being the total _attack damage_ the player has inflicted on the mob.
 * With `h` being the mob's maximum health.
