@@ -6,8 +6,9 @@ A script is at the most fundamental level a list of actions to execute. These ac
 Script          | Usage                              | Description
 --------------- | ---------------------------------------- | --------------------------------------------------
 command         | `command <command>`                      | Executes the given command as the console.
+dialog          | `dialog <id> <subid>`                    | Triggers the given dialog  
 flag            | `flag <add | sub | set> <flag> <amount>` | Adds or subtracts the given amount of a flag for a player.
-item            | `item <add | remove> <item> <amount>`     | Gives the player an item. Can also be used to give the player custom items.
+item            | `item <add | remove> <item> <amount>`    | Gives the player an item. Can also be used to give the player custom items.
 money           | `money <add | sub> <amount>`             | Adds or subtract the given amount of money for a player.
 note            | `note <message>`                         | Shows an informational message to a player.
 option (dialog) | `option <option>`                        | Shows the given dialog option in the current dialog script.
