@@ -51,7 +51,7 @@ The attack damage includes a modifier regarding the environment a player is in. 
 ##### Effective Damage ######
 The _effective damage_ is the damage that a mob or player receives during an attack. This damage is `1` at minimum. The `effective damage` is calculated as such.
 
-`e(d, r, i) = max(a * d * i, 1)`
+`e(a, d, i) = max(a * d * i, 1)`
 * Where `e(...)` is the effective damage of the attack.
 * Where `a` is the attack damage.
 * Where `d` is a defense's armor modifier. See [[Armor Math]]
