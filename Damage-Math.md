@@ -42,11 +42,11 @@ The attack damage includes a modifier for the currently equipped and applicable 
 
 ###### Environmental Modifier #######
 The attack damage includes a modifier regarding the environment a player is in. This modifier is:
-* `0.9` at night
-* `1.05` at daytime in friendly grounds (captured fortress, village, etc).
-* `0.7` at any time in snowy conditions.
 * `0.6` at any time in mountain areas.
+* `0.7` at any time in snowy conditions.
+* `0.9` at night
 * `1.0` in all other conditions.
+* `1.05` at daytime in friendly grounds (captured fortress, village, etc).
 
 ##### Effective Damage ######
 The _effective damage_ is the damage that a mob or player receives during an attack. This damage is `1` at minimum. The `effective damage` is calculated as such.
