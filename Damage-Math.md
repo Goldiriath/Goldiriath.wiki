@@ -6,7 +6,7 @@ If an item tier is not present, it defaults to `NORMAL`.
 
 `b(m, t, l) = 10 + m * t * (1.1)^l`
 * Where `b(...)` is the base damage of the weapon.
-* Where `w` is the weapon's material modifier.
+* Where `m` is the weapon's material modifier.
 * Where `t` it the tier modifier, or `1` if not present.
 * Where `l` is the level of the item, or `0` if not present.
 
