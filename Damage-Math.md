@@ -4,9 +4,9 @@ All in-game items have a _base damage_. Unless an item's base damage value is pr
 If an item level is not present, it defaults to `0`.
 If an item tier is not present, it defaults to `NORMAL`.
 
-`b = 10 + m * t * (1.1)^l`
-* Where `b` is the base damage of the weapon.
-* Where `m` is the material modifier of the weapon.
+`b(m, t, l) = 10 + m * t * (1.1)^l`
+* Where `b(...)` is the base damage of the weapon.
+* Where `w` is the weapon's material modifier.
 * Where `t` it the tier modifier, or `1` if not present.
 * Where `l` is the level of the item, or `0` if not present.
 
@@ -27,8 +27,9 @@ Base damage factors in a modifier for the item's tier. The modifier is predefine
 ##### Attack Damage #####
 When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
 
-`a = b * s * i * e`
-* Where `a` is a weapon's attack damage.
+`a(b, s, i, e) = b * s * i * e`
+* Where `a(...)` is a weapon's attack damage.
+* Where `b` is the base damage of the weapon.
 * Where `s` is an attack's skill modifier.
 * Where `i` is an attack's inventory modifier.
 * Where `e` is an attack's environmental modifier.
@@ -50,8 +51,9 @@ The attack damage includes a modifier regarding the environment a player is in. 
 ##### Effective Damage ######
 The _effective damage_ is the damage that a mob or player receives during an attack. This damage is `1` at minimum. The `effective damage` is calculated as such.
 
-`f = max(d * r * i, 1)`
-* Where `f` is the effective damage of the attack.
+`e(d, r, i) = max(a * d * i, 1)`
+* Where `e(...)` is the effective damage of the attack.
+* Where `a` is the attack damage.
 * Where `d` is a defense's armor modifier. See [[Armor Math]]
 * Where `i` is a defense's inventory modifier.
 * Where `max(a,b)` is the [maximum function](http://www.fon.hum.uva.nl/praat/manual/Formulas_4__Mathematical_functions.html).
