@@ -32,6 +32,9 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * [@derpfacedirk](https://github.com/derpfacedirk) - Lead Lore
 * clouds0034
 
+##### Texturing #####
+* [@JeromSar](https://github.com/JeromSar]
+
 ##### Music #####
 * [TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
 * [Approaching Nirvana](https://www.youtube.com/channel/UC9EzN5XNxhxqHZevM9kSuaw)
