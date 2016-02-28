@@ -1,6 +1,6 @@
 Work in progress..
 
-**shops/generalstore.yml**
+**shops/shop_generalstore.yml**
 ```yaml
 # Multiplier which defines how much lower this shop will buy items for.
 exchange: 0.8
