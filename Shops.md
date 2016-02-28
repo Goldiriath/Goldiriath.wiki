@@ -7,13 +7,13 @@ exchange: 0.8
 type: BOTH # Can be "BUY", "SELL" or "BOTH"
 products:
 - LOG 5
-# This shop will only buy planks from players (and never sell them).
-# Note: The value of planks is 200, but the actual buying price is 0.8 * 200 = 160!
-- WOOD 200 buy
+# Players can only sell WOOD to this shop.
+# Note: The value of planks is 200, but the actual selling price is 0.8 * 200 = 160!
+- WOOD 200 sell
 - STONE 2
 - DIRT 1
 - SAND 2
 - GLOWSTONE 10
-# This shop will only sell diamonds to players (and never buy them).
-- DIAMOND 20 sell
+# Players can only buy diamonds from the shop.
+- DIAMOND 20 buy
 ```
