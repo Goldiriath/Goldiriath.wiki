@@ -24,11 +24,11 @@ Base damage factors in a modifier for the item's tier. The modifier is predefine
 * RARE: `1.21`
 * LEGENDARY: `1.33`
 
-##### Combat Damage #####
-When a player or mob attacks another player, _combat damage_ is inflicted. The combat damage is calculated as follows:
+##### Attack Damage #####
+When a player or mob attacks another player, _attack damage_ is inflicted. The attack damage is calculated as follows:
 
 `a(b, s, i, e) = b * s * i * e`
-* Where `a(...)` is a weapon's combat damage.
+* Where `a(...)` is a weapon's attack damage.
 * Where `b` is the base attack of the weapon.
 * Where `s` is an attack's skill modifier.
 * Where `i` is an attack's inventory modifier.
