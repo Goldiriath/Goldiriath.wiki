@@ -1,8 +1,8 @@
 * [[Home]]
 * Math
   * [[Aggro Math]]
+  * [[Attack Math]]
   * [[Armor Math]]
-  * [[Damage Math]]
   * [[Health Math]]
   * [[XP Math]]
 * Questing
