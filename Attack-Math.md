@@ -29,7 +29,7 @@ When a player or mob attacks another player, _combat damage_ is inflicted. The c
 
 `a(b, s, i, e) = b * s * i * e`
 * Where `a(...)` is a weapon's combat damage.
-* Where `b` is the base damage of the weapon.
+* Where `b` is the base attack of the weapon.
 * Where `s` is an attack's skill modifier.
 * Where `i` is an attack's inventory modifier.
 * Where `e` is an attack's environmental modifier.
