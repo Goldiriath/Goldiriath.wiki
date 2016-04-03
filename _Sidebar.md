@@ -1,7 +1,7 @@
 * [[Home]]
 * Math
   * [[Aggro Math]]
-  * [[Attack Math]]
+  * [[Damage Math]]
   * [[Armor Math]]
   * [[Health Math]]
   * [[XP Math]]
