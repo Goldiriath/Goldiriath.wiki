@@ -9,10 +9,10 @@ The armor modifier can then be calculated as follows:
 * Where `b` is the calculated total base defense.
 
 ##### Base Armor #####
-Each armor piece has a _base armor_. For most items, this will be a value between 0 and 1000. A armor piece's base defense is calculated as such:
+Each armor piece has a _base armor_. For most items, this will be a value between 0 and 1000. A armor piece's base armor is calculated as such:
 
 `b = 1 + 10 * 1.08306^(l-1) * t * h`
-* Where `b` is an armor piece's armor value.
+* Where `b` is an armor piece's base armor.
 * Where `l` is an armor piece's level.
 * Where `t` is an armor piece's tier modifier.
 * Where `h` is an armor piece's heaviness modifier.
