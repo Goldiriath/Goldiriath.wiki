@@ -1,5 +1,5 @@
 ##### Base Damage #####
-All in-game items have a _base dage_. Unless an item's base attack value is predefined (see [[Custom Items]]), this value is calculated from the following item properties:
+All in-game items have a _base damage_. Unless an item's base damage value is predefined (see [[Custom Items]]), this value is calculated from the following item properties:
 
 If an item level is not present, it defaults to `0`.
 If an item tier is not present, it defaults to `NORMAL`.
