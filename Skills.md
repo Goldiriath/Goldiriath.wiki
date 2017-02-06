@@ -1,26 +1,26 @@
 Bow:
 - DPS
   - Quick shot [A]: 
-    - Shoots one arrow dealing 1.2 times normal dammage.
+    - Shoots one arrow dealing 1.2 times normal damage.
     - Costs 10 mana.
     - Five seccond cooldown.
     - Requires none.
 
   - Power shot [A]:
-    - Shoots one arrow dealing 1.7 times normal dammage.
+    - Shoots one arrow dealing 1.7 times normal damage ignoring 30% of the enemy's armour.
     - Costs 50 mana.
     - 15 seccond cooldown.
     - requires one Bow skill.
 
   - Bleeding Arrows [A]:
-    - All Bow dammage skills deal bleed dammage equal to 0.2 times normal dammage. (basic attacks included)
+    - All Bow dammage skills deal bleed dammage equal to 0.2 times normal damage. (basic attacks included)
     - 10 secconds duration
     - Costs 30 mana.
     - 20 seccond cooldown.
     - requires two Bow skill.
 
   - Punch shot [A]:
-    - Shoots one arrow with significant knockback dealing normal dammage and slowing.
+    - Shoots one arrow with significant knockback dealing normal damage and slowing.
     - Costs 20 mana.
     - 25 seccond cooldown.
     - requires two Bow skill.
