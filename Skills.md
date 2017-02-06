@@ -13,7 +13,7 @@ Bow:
     - requires one Bow skill.
 
   - Bleeding Arrows [A]:
-    - All Bow dammage skills deal bleed dammage equal to 0.2 times normal damage. (basic attacks included)
+    - All Bow damage skills deal bleed damage equal to 0.2 times normal damage. (basic attacks included)
     - 10 secconds duration
     - Costs 30 mana.
     - 20 second cooldown.
@@ -26,7 +26,7 @@ Bow:
     - requires two Bow skills.
 
   - Spread shot [A]:
-    - Shoots 7 arrows in a cone dealing 0.7 dammage each and slowing.
+    - Shoots 7 arrows in a cone dealing 0.7 damage each and slowing.
     - Costs 25 mana.
     - 20 second cooldown.
     - requires three Bow skills
