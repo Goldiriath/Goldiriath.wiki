@@ -13,23 +13,23 @@ Bow:
     - requires one Bow skill.
 
   - Bleeding Arrows [A]:
-    - All Bow damage skills deal bleed damage equal to 0.2 times normal damage. (basic attacks included)
-    - 10 secconds duration
+    - All Bow damage skills deal bleed damage equal to 0.2 times normal damage, over 1 second. (basic attacks included)
+    - 10 secconds duration.
     - Costs 30 mana.
     - 20 second cooldown.
     - requires two Bow skills.
 
   - Punch shot [A]:
-    - Shoots one arrow with significant knockback dealing normal damage and slowing.
+    - Shoots one arrow with significant knockback dealing normal damage and slowing (slowness 1 for 4 seconds).
     - Costs 20 mana.
     - 25 second cooldown.
     - requires two Bow skills.
 
   - Spread shot [A]:
-    - Shoots 7 arrows in a cone dealing 0.7 damage each and slowing.
+    - Shoots 7 arrows in a cone dealing 0.7 damage each and slowing (slowness 2 for 6 seconds).
     - Costs 25 mana.
     - 20 second cooldown.
-    - requires three Bow skills
+    - requires three Bow skills.
 
 sword:
 - tank
