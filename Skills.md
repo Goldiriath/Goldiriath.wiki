@@ -3,27 +3,33 @@ Bow:
   - Quick shot [A]: 
     - Shoots one arrow dealing 1.2 times normal damage.
     - Costs 10 mana.
-    - Five seccond cooldown.
+    - Five second cooldown.
     - Requires none.
 
   - Power shot [A]:
     - Shoots one arrow dealing 1.7 times normal damage ignoring 30% of the enemy's armour.
     - Costs 50 mana.
-    - 15 seccond cooldown.
+    - 15 second cooldown.
     - requires one Bow skill.
 
   - Bleeding Arrows [A]:
     - All Bow dammage skills deal bleed dammage equal to 0.2 times normal damage. (basic attacks included)
     - 10 secconds duration
     - Costs 30 mana.
-    - 20 seccond cooldown.
-    - requires two Bow skill.
+    - 20 second cooldown.
+    - requires two Bow skills.
 
   - Punch shot [A]:
     - Shoots one arrow with significant knockback dealing normal damage and slowing.
     - Costs 20 mana.
-    - 25 seccond cooldown.
-    - requires two Bow skill.
+    - 25 second cooldown.
+    - requires two Bow skills.
+
+  - Spread shot [A]:
+    - Shoots 7 arrows in a cone dealing 0.7 dammage each and slowing.
+    - Costs 25 mana.
+    - 20 second cooldown.
+    - requires three Bow skills
 
 sword:
 - tank
