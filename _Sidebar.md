@@ -12,6 +12,7 @@
 * Profiles
   * [[Loot Tables]]
   * [[Mob Spawns]]
+* [[Skills]]
 * [[Shops]]
 * [[Inventory]]
 * [[Custom Items]]
