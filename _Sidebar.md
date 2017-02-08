@@ -15,5 +15,7 @@
 * [[Skills]]
 * [[Shops]]
 * [[Inventory]]
-* [[Custom Items]]
+* Items
+  * [[Custom Items]]
+  * [[Texturing]]
 * [[Development Scheme]]
