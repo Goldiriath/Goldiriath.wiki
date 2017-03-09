@@ -38,8 +38,9 @@ Wand
 - DPS
   - Ward [A]:
     - gives the player an elemental protective ward (you can chose between 4 elements).
+      - Gives the player a shield equal to 2 times the damage of the wand of that player.
       - Fire, Water, Wind, Earth.
-      - While the ward is not intact the element of that ward empowers the users other spells.
+      - While the shield is intact the element of that shield empowers the users other spells.
     - Costs 10 mana.
     - 10 second cool down.
     - requires none.
