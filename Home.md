@@ -34,7 +34,7 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * [@JeromSar](https://github.com/JeromSar)
 
 ##### Sponsor #####
-* [@WickedGamingUK](https://github.com/WickedGamingUK)
+* Dan Jones ([@Fyrsta](https://github.com/Fyrsta))
 
 ##### Music #####
 * [TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
