@@ -4,7 +4,7 @@ For weapons: Unless a `type` value is present, material type defaults, defaults 
 All usable materials can be found [here](https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Material.java).
 
 ##### Item tiers #####
-There are currently 4 item tiers available for use:
+There are currently 5 item tiers available for use:
 * BATTERED
 * NORMAL
 * CRAFTED
