@@ -12,7 +12,7 @@ There are currently 5 item tiers available for use:
 * LEGENDARY
 
 ##### Item damage #####
-Unless a `damage` value is present, damage is calculated using the standard damage calculation method (see [[Damage Math]]).
+Unless a `damage` value is present, the item's _base damage_ is calculated using the standard damage calculation method (see [[Damage Math]]).
 
 ---
 ##### Example tier configuration ######
@@ -23,7 +23,7 @@ evagarna:
     name: '&cEvagarna' # optional
     type: IRON_SWORD # optional for weapons
     data: 2 # optional, defaults to 0
-    damage: 20 # optional for weapons
+    damage: 20 # optional for weapons. Defines the item's base damage.
     level: 8 # optional for non-weapons, defaults to 0
     tier: CRAFTED # optional for non-weapons, defaults to not-visible
     lore: # optional
