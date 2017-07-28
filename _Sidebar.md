@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Development]]
 * Math
   * [[Aggro Math]]
   * [[Damage Math]]
@@ -18,4 +19,3 @@
 * Items
   * [[Custom Items]]
   * [[Texturing]]
-* [[Development Scheme]]
