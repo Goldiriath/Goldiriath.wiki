@@ -6,7 +6,7 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * Reaching **Closed Beta** in a while
 * Reaching **Open Beta** after some time
 
-##### Team
+### Team
 * Casper Henkes ([@cashenkes](https://github.com/cashenkes) - Community Lead)
 * Jerom van der Sar ([@JeromSar](https://github.com/JeromSar) - Development Lead)
 * Stijn Swart ([@tijn28](https://github.com/tijn28))
