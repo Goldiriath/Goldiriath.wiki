@@ -1,6 +1,6 @@
 Below follows the development scheme for Goldiriath. All developers should adhere to this scheme when contributing to Goldiriath.
 
-* The `devel` branch is development sync branch.  Other branches should merge with this branch in order to keep source code up to date. The source code on the `staging` branch is guaranteed to:
+* The `devel` branch is development sync branch.  Other branches should merge with this branch in order to keep source code up to date. The source code on the `devel` branch is guaranteed to:
   * Show no errors at server start.
   * Work as expected, with minor bugs at most in initial testing, where testing is possible.
 
