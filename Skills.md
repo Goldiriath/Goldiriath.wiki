@@ -2,48 +2,45 @@ Skills
 
 Bow:
 - DPS
-  - Quick shot [A]: 
-    - Shoots one arrow dealing 1.2 times normal damage.
-    - Costs 10 mana.
-    - Five second cool down.
-    - Requires none.
-
   - Power shot [A]:
     - Shoots one arrow dealing 1.7 times normal damage ignoring 30% of the enemy's armour.
     - Costs 50 mana.
     - 15 second cool down.
-    - requires one Bow skill.
+    - Requires none.
+
+  - Punch shot [A]:
+    - Shoots one arrow with significant knock back dealing normal damage and slowing (slowness 1 for 4 seconds).
+    - Costs 20 mana.
+    - 25 second cool down.
+    - Requires two Bow skills.
+
+  - Spread shot [A]:
+    - Shoots 7 arrows in a cone dealing 0.7 damage each and slowing (slowness 2 for 6 seconds).
+    - Costs 25 mana.
+    - 20 second cool down.
+    - Requires one Bow skills.
 
   - Bleeding Arrows [A]:
     - All Bow damage skills deal bleed damage equal to 0.2 times normal damage, over 1 second. (basic attacks included)
     - 10 secconds duration.
     - Costs 30 mana.
     - 20 second cool down.
-    - requires two Bow skills.
+    - Requires tree Bow skills.
 
-  - Punch shot [A]:
-    - Shoots one arrow with significant knock back dealing normal damage and slowing (slowness 1 for 4 seconds).
-    - Costs 20 mana.
-    - 25 second cool down.
-    - requires two Bow skills.
-
-  - Spread shot [A]:
-    - Shoots 7 arrows in a cone dealing 0.7 damage each and slowing (slowness 2 for 6 seconds).
-    - Costs 25 mana.
-    - 20 second cool down.
-    - requires three Bow skills.
-
+  - Strong Grip [P]:
+    - While a bow is equiped the arrows of the player will have its flight speed increased by 10%
+    - Requires tree Bow skills.
 
 Wand
 - DPS
   - Ward [A]:
-    - gives the player an elemental protective ward (you can chose between 4 elements).
+    - Gives the player an elemental protective ward (you can chose between 4 elements).
       - Gives the player a shield equal to 2 times the damage of the wand of that player.
       - Fire, Water, Wind, Earth.
       - While the shield is intact the element of that shield empowers the users other spells.
     - Costs 10 mana.
     - 10 second cool down.
-    - requires none.
+    - Requires none.
 
   - Elemental Blast [A]:
     - Deals 1.2 times normal damage with added effects for each element,
@@ -71,8 +68,43 @@ Wand
       - Gives 10% extra damage for 10 seconds.
     - 10 second cool down.
     - Costs 10% maximun health (no damage reduction aplied).
-    - Requires one Wand skill.
+    - Requires three Wand skill.
 
   - Increasing Power [P]:
     - While wielding a wand the maximun mana of the player is increased by 10, and his/her spells deal 3% more damage.
-    - Requires 3 Wand skills.
+    - Requires three Wand skills.
+
+
+Sword
+- Tanky
+  - Holy Slam[A]:
+    - The player slams the enemy with its blade imbued with holy energy. This deals high dammage to undead enemy's
+      - Deals 1.2 times the swords base dammage with 80% bonus dammage against undead.
+    - Costs 50% mana.
+    - 10 second cool down.
+    - Requires none.
+
+  - protective formation [A]:
+    - The player goes into a defencive stance absorbing 50% of dammage taken for 4 secconds and gaining all absorbed dammage as a shield that lasts for 10 secconds (shield is gained after the dammage absorbsion ends).
+      - Gives the player a shield equal to 50% dammage taken over 4 secconds.
+    - Costs 50% mana.
+    - 60 second cool down.
+    - Requires one sword skills.
+
+  - Blessing [A]:
+    - The player says a quick prayer that heals the player for 5% maximum health + 10% missing health.
+      - Gives the player a shield equal to 50% dammage taken over 4 secconds.
+    - Costs 10 mana.
+    - 45 second cool down.
+    - Requires two sword skills.
+
+  - Divine Light [A]:
+    - The player trows a ball of holy energy to an ally healing said ally (can be self cast for half duration and effectiveness)
+      - heal the target for 8% max health + 16% missing health over 8 seconds.
+    - Costs 10 mana.
+    - 10 second cool down.
+    - Requires two sword skills.
+
+  - Hidden blessing [P]:
+    - While wielding a sword increase incomming and outgoing healing by 15%.
+    - Requires 3 sword skills.
