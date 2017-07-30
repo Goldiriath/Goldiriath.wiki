@@ -100,7 +100,7 @@ Sword
     - Requires two sword skills.
 
   - Divine Light [A]:
-    - The player trows a ball of holy energy to an ally healing said ally (can be self cast for half duration and effectiveness)
+    - The player trows a ball of holy energy to an ally healing said ally.
       - heal the target for 8% max health + 16% missing health over 8 seconds.
     - Costs 10 mana.
     - 10 second cool down.
