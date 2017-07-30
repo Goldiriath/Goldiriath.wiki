@@ -93,7 +93,6 @@ Sword
 
   - Blessing [A]:
     - The player says a quick prayer that heals the player for 5% maximum health + 10% missing health.
-      - Gives the player a shield equal to 50% dammage taken over 4 secconds.
     - Costs 10 mana.
     - 45 second cool down.
     - Requires two sword skills.
