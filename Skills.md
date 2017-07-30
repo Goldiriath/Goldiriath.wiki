@@ -1,3 +1,5 @@
+Active Skills [A] are for the alpha, while we will wait a bit with implementing Passive Skills [P].
+
 Skills
 
 Bow:
