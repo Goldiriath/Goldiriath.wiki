@@ -7,9 +7,9 @@ Script          | Usage                              | Description
 --------------- | ---------------------------------------- | --------------------------------------------------
 command         | `command <command>`                      | Executes the given command as the console.
 dialog          | `dialog <id> <subid>`                    | Triggers the given dialog  
-flag            | `flag <add | sub | set> <flag> <amount>` | Adds or subtracts the given amount of a flag for a player.
-item            | `item <add | remove> <item> <amount>`    | Gives the player an item. Can also be used to give the player custom items.
-money           | `money <add | sub> <amount>`             | Adds or subtract the given amount of money for a player.
+flag            | `flag <add / sub / set> <flag> <amount>` | Adds or subtracts the given amount of a flag for a player.
+item            | `item <add / remove> <item> <amount>`    | Gives the player an item. Can also be used to give the player custom items.
+money           | `money <add / sub> <amount>`             | Adds or subtract the given amount of money for a player.
 note            | `note <message>`                         | Shows an informational message to a player.
 option (dialog) | `option <option>`                        | Shows the given dialog option in the current dialog script.
 skillpoint      | `skillpoint <amount>`                    | Gives a player the said amount of skillpoints.
@@ -17,7 +17,7 @@ out (dialog)    | `out <sound> <message>`                  | Shows the given mes
 out (quest)     | `out <dialog> <sound> <message>`         | Shows the given message as the NPC in the provided dialog.
 potion          | `potion <type> <duration> <amplifier> [ambient (true/false)]` | Gives the player a potion effect. Type can be any of [these](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). Duration is in ticks. Amplifier is 1-5. Ambient determines whether or not the particles for this effect are more translucent. Ambient is optional and defaults to true.
 quest           | `quest <quest> <stage>`                 | Triggers the given stage in for the given quest.
-xp              | `xp <add | sub> <amount>`                | Adds or subtracts the given amount of XP for a player.
+xp              | `xp <add / sub> <amount>`                | Adds or subtracts the given amount of XP for a player.
 zap (quest)     | `zap <stage>`                            | Triggers the given stage in the current quest script.
 zap (dialog)    | `zap <dialog>`                           | Triggers the given dialog in the current dialog script.
 
