@@ -2,7 +2,7 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 
 ### Roadmap
 * Current Status: **Pre-Alpha**
-* Reaching **Alpha** "Soon" (TM) ([TODO Issue](https://github.com/Goldiriath/Goldiriath/issues/5))
+* Reaching **Alpha** "Soon" ([TODO Issue](https://github.com/Goldiriath/Goldiriath/issues/5))
 * Reaching **Closed Beta** in a while
 * Reaching **Open Beta** after some time
 
