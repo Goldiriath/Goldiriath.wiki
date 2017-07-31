@@ -27,3 +27,5 @@ STAINED_GLASS    | 12   | Knife skill: TBD
 STAINED_GLASS    | 13   | Knife skill: TBD
 STAINED_GLASS    | 14   | Knife skill: TBD
 STAINED_GLASS    | 15   | Knife skill: TBD
+EMERALD          | 0    | Wand
+SHEARS           | 0    | Knife
