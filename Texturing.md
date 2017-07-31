@@ -2,10 +2,11 @@ Material         | Data | Description
 ---------------- | ---- | ----------------------
 THIN_GLASS       | 0    | Menu done
 THIN_GLASS       | 1    | Menu cancel
-THIN_GLASS       | 3    | Skill category bow
-THIN_GLASS       | 4    | Skill category sword
-THIN_GLASS       | 5    | Skill category knife
-THIN_GLASS       | 6    | Skill category wand
+THIN_GLASS       | 2    | Skill unlearned
+THIN_GLASS       | 3    | Skill category sword
+THIN_GLASS       | 4    | Skill category bow
+THIN_GLASS       | 5    | Skill category wand
+THIN_GLASS       | 6    | Skill category knife
 POTION (healing) | n.a. | Health Potion
 POTION (awkward) | n.a. | Mana Potion
 STAINED_GLASS    | 0    | Sword skill: Holy Slam
