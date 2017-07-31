@@ -12,8 +12,8 @@ If an item tier is not present, it defaults to `NORMAL`.
 
 ###### Material Modifier ######
 * BOW: `1.1`
-* SHEARS: `0.8`
-* STICK: `1.025`
+* SHEARS (knife): `0.8`
+* EMERALD (wand): `1.025`
 * All other: `1.0`
 
 ###### Tier Multiplier ######
