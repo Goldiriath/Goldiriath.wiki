@@ -7,6 +7,8 @@ THIN_GLASS       | 3    | Skill category sword
 THIN_GLASS       | 4    | Skill category bow
 THIN_GLASS       | 5    | Skill category wand
 THIN_GLASS       | 6    | Skill category knife
+THIN_GLASS       | 7    | Menu buy items
+THIN_GLASS       | 8    | Menu sell items
 POTION (healing) | n.a. | Health Potion
 POTION (awkward) | n.a. | Mana Potion
 STAINED_GLASS    | 0    | Sword skill: Holy Slam
