@@ -21,3 +21,59 @@ products:
 # Players can only buy diamonds from the shop.
 - DIAMOND 20 buy
 ```
+
+***dialogs/shopkeeper.yml***
+```yml
+# Citizens ID
+id: 0
+
+# NPC name
+name: '&bShopkeeper'
+
+# When the citizen is clicked, the following dialogs will be checked from top
+# to bottom until a dialog can be triggered. If none can, nothing happens.
+click:
+- greeting
+
+options:
+    doing:
+        good:
+            display: '&2I''m doing great'
+            dialog: good_to_hear
+        no:
+            display: '&4I''m terrible!'
+            dialog: good_to_hear
+    shop:
+        yes:
+            display: '&2Show me what you got!?'
+            dialog: open_shop
+        no:
+            display: '&4Nah'
+            dialog: bye
+
+# Dialogs
+dialogs:
+    greeting:
+        script:
+        - 0 out Hey, how are you doing?
+        - 20 option doing
+
+    good_to_hear:
+        script:
+        - 0 out Great to hear!
+        - 20 out $warez Want to see my warez?
+        - 20 option shop
+        
+    bye:
+        script:
+        - 0 out Okay, then
+
+    open_shop:
+        script:
+        - 0 out Alright!
+        - 20 shop example after_shop
+
+    after_shop:
+        script:
+        -  0 out Pleasure doing business with you!
+```
