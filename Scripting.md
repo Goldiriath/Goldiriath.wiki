@@ -14,7 +14,7 @@ note            | `note <message>`                         | Shows an informatio
 option (dialog) | `option <option>`                        | Shows the given dialog option in the current dialog script.
 skillpoint      | `skillpoint <amount>`                    | Gives a player the said amount of skillpoints.
 out (dialog)    | `out [$sound] <message>`                 | Shows the given message as the current NPC in the current dialog. When sound is present, it is played as a sound ID to the player.
-out (quest)     | `out <dialog> [$sound] <message>`        | Shows the given message as the NPC in the provided dialog. When sound is present, it is played as a sound ID to the player.
+out (quest)     | `out [$sound] <dialog> <message>`        | Shows the given message as the NPC in the provided dialog. When sound is present, it is played as a sound ID to the player.
 potion          | `potion <type> <duration> <amplifier> [ambient (true/false)]` | Gives the player a potion effect. Type can be any of [these](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). Duration is in ticks. Amplifier is 1-5. Ambient determines whether or not the particles for this effect are more translucent. Ambient is optional and defaults to true.
 quest           | `quest <quest> <stage>`                  | Triggers the given stage in for the given quest.
 shop            | `shop <shop> [callbackdialog]`           | Opens the requested shop. If callback is present (only for dialog scripts), that dialog is opened when the shop is gracefully closed (i.e. not when ESC is pressed).
