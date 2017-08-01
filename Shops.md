@@ -71,7 +71,7 @@ dialogs:
     open_shop:
         script:
         - 0 out Alright!
-        - 20 shop example after_shop
+        - 20 shop generalstore after_shop
 
     after_shop:
         script:
