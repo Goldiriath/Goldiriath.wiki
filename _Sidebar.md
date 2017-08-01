@@ -1,11 +1,5 @@
 * [[Home]]
 * [[Development]]
-* Math
-  * [[Aggro Math]]
-  * [[Damage Math]]
-  * [[Armor Math]]
-  * [[Health Math]]
-  * [[XP Math]]
 * Questing
   * [[Scripting]]
   * [[Dialogs]]
@@ -14,8 +8,13 @@
   * [[Mob Spawns]]
   * [[Loot Tables]]
   * [[Shops]]
+* Math
+  * [[Aggro Math]]
+  * [[Damage Math]]
+  * [[Armor Math]]
+  * [[Health Math]]
+  * [[XP Math]]]
 * [[Skills]]
-* [[Shops]]
 * [[Inventory]]
 * Items
   * [[Custom Items]]
