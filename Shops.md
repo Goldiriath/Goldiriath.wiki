@@ -12,10 +12,9 @@ type: BOTH
 
 products:
 - WOOD 5
-# Players can only sell WOOD to this shop.
-# Note: The value of planks is 200, but the actual selling price is 0.8 * 200 = 160!
-- PLANK 200 sell
-- STONE 2
+# Players can only sell STONE to this shop.
+# Note: The value of STONE is 200, but the actual selling price is 0.8 * 200 = 160!
+- STONE 200 sell
 - DIRT 1
 - SAND 2
 - GLOWSTONE 10
