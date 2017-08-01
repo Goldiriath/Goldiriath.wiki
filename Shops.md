@@ -22,7 +22,7 @@ products:
 - DIAMOND 20 buy
 ```
 
-***dialogs/shopkeeper.yml***
+**dialogs/shop_shopkeeper.yml**
 ```yml
 # Citizens ID
 id: 0
