@@ -13,7 +13,7 @@
   * [[Damage Math]]
   * [[Armor Math]]
   * [[Health Math]]
-  * [[XP Math]]]
+  * [[XP Math]]
 * [[Skills]]
 * [[Inventory]]
 * Items
