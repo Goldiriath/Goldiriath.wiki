@@ -11,8 +11,9 @@
   * [[Dialogs]]
   * [[Quests]]
 * Profiles
-  * [[Loot Tables]]
   * [[Mob Spawns]]
+  * [[Loot Tables]]
+  * [[Shops]]
 * [[Skills]]
 * [[Shops]]
 * [[Inventory]]
