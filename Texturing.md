@@ -20,7 +20,7 @@ STAINED_GLASS             | 3    | Sword skill: Blessing
 STAINED_GLASS             | 4    | Bow skill: Power shot
 STAINED_GLASS             | 5    | Bow skill: Punch shot
 STAINED_GLASS             | 6    | Bow skill: Spread shot
-BLACK_GLAZED_TERRACOTTA   | 7    | Bow skill: Bleeding Arrows
+STAINED_GLASS             | 7    | Bow skill: Bleeding Arrows
 STAINED_GLASS             | 8    | Wand skill: Ward
 STAINED_GLASS             | 9    | Wand skill: Elemental Blast
 STAINED_GLASS             | 10   | Wand skill: Elemental Wave
