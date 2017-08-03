@@ -11,6 +11,10 @@ STAINED_GLASS             | 5    | Skill category wand
 STAINED_GLASS             | 6    | Skill category knife
 STAINED_GLASS             | 7    | Menu buy items
 STAINED_GLASS             | 8    | Menu sell items
+STAINED GLASS             | 9    | Fire element
+STAINED_GLASS             | 10   | Water element
+STAINED_GLASS             | 11   | Air element
+STAINED_GLASS             | 12   | Earth element
 POTION (healing)          | n.a. | Health Potion
 POTION (awkward)          | n.a. | Mana Potion
 STAINED_GLASS_PANE        | 0    | Sword skill: Holy Slam
