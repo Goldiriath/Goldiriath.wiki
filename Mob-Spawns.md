@@ -4,11 +4,11 @@ With MobSpawn profiles, you can configure the way mobspawn signs spawn mobs, fol
 ```yaml
 hellzombie:
     name: '&4Zombie of Hell'
+    spawn_threshold: 600
     type: ZOMBIE
     level: 3
-    spawn_threshold: 600
-    item: IRON_SWORD:5
     health: 30
+    item: IRON_SWORD:5
     damage: 6
     helmet: LEATHER_HELMET:3
     chestplate: DIAMOND_CHESTPLATE:2
