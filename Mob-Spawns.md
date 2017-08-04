@@ -15,12 +15,14 @@ hellzombie:
     loot:
         profile: basic_loot
         tier: SWARM
+    # Optional: items
     items:
         hand: IRON_SWORD:5
         helmet: LEATHER_HELMET:3
         chestplate: DIAMOND_CHESTPLATE:2
         leggings: GOLD_LEGGINGS
         boots: IRON_BOOTS:15
+    # Optional: potion effects
     potions:
         SPEED:
             duration: -1
