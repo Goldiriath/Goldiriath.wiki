@@ -9,6 +9,7 @@ hellzombie:
     # Required: stats
     stats:
         level: 3
+        # Optional: If not present, the damage is calculated from the 'hand' item, which must then be present.
         damage: 6
         health: 30
     # Optional: loot table
