@@ -5,9 +5,11 @@ With MobSpawn profiles, you can configure the way mobspawn signs spawn mobs, fol
 hellzombie:
     name: '&4Zombie of Hell'
     type: ZOMBIE
-    level: 5
+    level: 3
     spawn_threshold: 600
     item: IRON_SWORD:5
+    health: 30
+    damage: 6
     helmet: LEATHER_HELMET:3
     chestplate: DIAMOND_CHESTPLATE:2
     leggings: GOLD_LEGGINGS
