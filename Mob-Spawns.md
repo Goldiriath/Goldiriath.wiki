@@ -4,7 +4,7 @@ With MobSpawn profiles, you can configure the way mobspawn signs spawn mobs, fol
 ```yaml
 hellzombie:
     name: '&4Zombie of Hell'
-    spawn_threshold: 600
+    time_threshold: 600
     type: ZOMBIE
     # Required: stats
     stats:
