@@ -5,8 +5,10 @@ With MobSpawn profiles, you can configure the way mobspawn signs spawn mobs, fol
 hellzombie:
     name: '&4Zombie of Hell'
     spawn_threshold: 600
-    loot: basic_loot
     type: ZOMBIE
+    loot:
+        profile: basic_loot
+        tier: SWARM
     stats:
         level: 3
         damage: 6
