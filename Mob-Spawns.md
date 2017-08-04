@@ -6,6 +6,7 @@ hellzombie:
     name: '&4Zombie of Hell'
     spawn_threshold: 600
     type: ZOMBIE
+    # Optional: loot table
     loot:
         profile: basic_loot
         tier: SWARM
