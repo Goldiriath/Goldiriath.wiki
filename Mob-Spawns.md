@@ -6,14 +6,15 @@ hellzombie:
     name: '&4Zombie of Hell'
     spawn_threshold: 600
     type: ZOMBIE
-    # Optional: loot table
-    loot:
-        profile: basic_loot
-        tier: SWARM
+    # Required: stats
     stats:
         level: 3
         damage: 6
         health: 30
+    # Optional: loot table
+    loot:
+        profile: basic_loot
+        tier: SWARM
     items:
         hand: IRON_SWORD:5
         helmet: LEATHER_HELMET:3
