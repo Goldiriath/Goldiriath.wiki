@@ -1,9 +1,13 @@
 Scripting is a feature of Goldiriath that aids in the creation of dynamic and intractable systems. Scripts are used in the creation of both quests and dialogs. Scripts are designed to be generic and universal so they can be reused. Below follows an overview of the scripting system Goldiriath provides. Some examples are provided to aid with script creation.
 
-**Scripts**  
+## Scripts
 A script is at the most fundamental level a list of actions to execute. These actions are usually dubbed _script items_ and several types of these script items exist and each type serves a single purpose. For example, there exist a script item to add XP to a player, a script item to start a quest and a script item to manage money. Each script line starts with an integer which defines the script item's delay. This delay is provided in the form of a non-negative integer representing the in-game ticks before the script is executed.
 
-Script          | Usage                              | Description
+Below you may find an overview of the available scrip items.
+
+#### Overview of script items
+
+Script          | Usage                                    | Description
 --------------- | ---------------------------------------- | --------------------------------------------------
 command         | `command <command>`                      | Executes the given command as the console.
 dialog          | `dialog <id> <subid>`                    | Triggers the given dialog  
@@ -23,21 +27,44 @@ zap (quest)     | `zap <stage>`                            | Triggers the given 
 zap (dialog)    | `zap <dialog>`                           | Triggers the given dialog in the current dialog script.
 
 
+#### Flags
+The flag system allows for the creation of dynamic content in Goldiriath. For example, NPC behavior might change depending on the choices you made with previous NPCs. Image that NPCs may consider a player either 'unfriendly' or 'dangerous' when they show disrespect or kill other NPCs respectively.
 
-**Examples**
+Each player has his own flag table which maintains the flags for a player. In its most basic form the flag table maps identifiers (strings) to values (positive integers). You can image the flag system looking like a two-column table as the one below. Note that flags values can never be zero or negative. Once a value becomes non-positive, it is removed automatically.
+
+###### Example flag table
+Identifier          | Value
+------------------- | -----
+nice_to_villagers   | 3
+monster_kills       | 4
+friendly            | 1
+
+You can modify flags to players with the `flag` item script:
+```yaml
+start_quest_dialog:
+- 5 flag add quests_started 1
+```
+
+Then you can restrict starting certain dialogs/quests when a until/unless/only if a player has a certain amount of flags:
+```yaml
+requirements:
+- flag monster_kills > 5
+```
+
+#### Scripting example (in a quest)
 ```yaml
 somequeststage:
-- '10 note You are now starting a quest!'
-- '10 note quest bakesomecake start'
-- '0 item give _firestonering 1'
-- '0 skillpoint 1'
-- '5 flag quest
-- '0 say <name> has started the quest!'
-- '5 note You have been given a firestone ring to deliver to <insert name here>.'
-- '4000 note You have been busy for quite a while, here's some XP and money!'
-- '0 xp add 50'
-- '0 money add 100'
-- '5000 zap otherstage'
+- 10 note You are now starting a quest!
+- 10 note quest bakesomecake start
+- 0 item give _firestonering 1
+- 0 skillpoint 1
+- 5 flag add quests_started 1
+- 0 say <name> has started the quest!
+- 5 note You have been given a firestone ring to deliver to Joseph
+- 4000 note You have been busy for quite a while, here's some XP and money!
+- 0 xp add 50
+- 0 money add 100
+- 5000 zap otherstage
 ```
 
 
