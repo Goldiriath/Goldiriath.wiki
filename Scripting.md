@@ -30,7 +30,7 @@ zap (dialog)    | `zap <dialog>`                           | Triggers the given 
 #### Flags
 The flag system allows for the creation of dynamic content in Goldiriath. For example, NPC behavior might change depending on the choices you made with previous NPCs. Image that NPCs may consider a player either 'unfriendly' or 'dangerous' when they show disrespect or kill other NPCs respectively.
 
-Each player has his own flag table which maintains the flags for a player. In its most basic form the flag table maps identifiers (strings) to values (positive integers). You can image the flag system looking like a two-column table as the one below. Note that flags values can never be zero or negative. Once a value becomes non-positive, it is removed automatically.
+Each player has his own flag table which maintains the flags for a player. In its most basic form the flag table maps identifiers (strings) to values (positive integers). You can image the flag system looking like a two-column table as the one below. Note that flags values can never be zero or negative. Once a value becomes non-positive, it is removed automatically. Likewise, a flag is added if it does not exist already.
 
 ###### Example flag table
 Identifier          | Value
