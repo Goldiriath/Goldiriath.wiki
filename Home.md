@@ -18,8 +18,8 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * Dan Jones ([@Fyrsta](https://github.com/Fyrsta))
 
 ##### Retired Members
-* Stijn Swart ([@tijn28](https://github.com/tijn28))
-* Koen du Buf ([@KoenDuBuf](https://github.com/KoenDuBuf))
+* ([@tijn28](https://github.com/tijn28))
+* ([@KoenDuBuf](https://github.com/KoenDuBuf))
 * [@Vertanzil](https://github.com/Vertanzil)
 * [@Breesboar](https://github.com/Breesboar)
 * [@Hakhaktak](https://github.com/Hakhaktak)
