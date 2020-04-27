@@ -46,7 +46,7 @@ dialogs:
         - 0 out Hello, I''m Joe, the local farmer!
         - 30 out Do you want to help me bake a cake?
         - 15 note You are about to accept a quest
-        - '0 option helpme
+        - 0 option helpme
 
     # The player's busy
     quest_busy:
