@@ -26,8 +26,3 @@ Welcome to Goldiriath, a customized to the brim, Minecraft RPG server. This repo
 * [@Hakhaktak](https://github.com/Hakhaktak)
 * [@ZoltarV](https://github.com/ZoltarV)
 
-
-##### Music #####
-* [TheFatRat](https://www.youtube.com/user/ThisIsTheFatRat)
-* [Approaching Nirvana](https://www.youtube.com/channel/UC9EzN5XNxhxqHZevM9kSuaw)
-
